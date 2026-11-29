@@ -1,0 +1,109 @@
+{
+  "type": "tool",
+  "title": "awesome-hermes-skills",
+  "summary": "Hermes Agent skills and plugins: 350+ tools, memory providers, and guides for Nous Research's agent.",
+  "sourceUrl": "https://github.com/ZeroPointRepo/awesome-hermes-skills",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "ZeroPointRepo",
+    "repo": "awesome-hermes-skills",
+    "fullName": "ZeroPointRepo/awesome-hermes-skills",
+    "stars": 704,
+    "license": "MIT",
+    "topics": [
+      "agent-plugins",
+      "agent-skills",
+      "ai-agents",
+      "awesome",
+      "awesome-list",
+      "hermes",
+      "hermes-agent",
+      "mcp",
+      "nous-research"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-11-23T07:18:05Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-11-29",
+  "lastChecked": "2026-11-29",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Hermes Agent skills and plugins: 350+ tools, memory providers, and guides for Nous Research's agent.",
+    "Topics: agent-plugins, agent-skills, ai-agents, awesome, awesome-list",
+    "GitHub stars: 704",
+    "Last pushed: 2026-11-23"
+  ],
+  "id": "candidate-tool-github-zeropointrepo-awesome-hermes-skills",
+  "canonicalKey": "tool:github:zeropointrepo/awesome-hermes-skills",
+  "firstDiscoveredAt": "2026-11-29",
+  "lastSeenAt": "2026-11-29",
+  "crawlRuns": [
+    {
+      "runId": "2026-11-29-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-11-29"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "awesome-hermes-skills is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "Hermes Agent skills and plugins: 350+ tools, memory providers, and guides for Nous Research's agent.",
+      "Topics: agent-plugins, agent-skills, ai-agents, awesome, awesome-list",
+      "GitHub stars: 704"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-11-29",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "awesome-hermes-skills",
+  "publishedAt": "2026-11-29"
+}
