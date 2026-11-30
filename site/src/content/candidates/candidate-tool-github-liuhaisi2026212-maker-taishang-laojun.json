@@ -1,0 +1,114 @@
+{
+  "type": "tool",
+  "title": "taishang-laojun",
+  "summary": "太上老君·AI炼丹炉：抖音/小红书短视频创作 Skill。不知道拍啥、不会写稿，丢给你的 AI：找对标拆爆款、选题、系列策划、口播稿、标题、复盘、去AI味。Claude Code / Codex 等 npx 一行安装，豆包等聊天智能体用 Bot 版。",
+  "sourceUrl": "https://github.com/liuhaisi2026212-maker/taishang-laojun",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "liuhaisi2026212-maker",
+    "repo": "taishang-laojun",
+    "fullName": "liuhaisi2026212-maker/taishang-laojun",
+    "stars": 702,
+    "license": "NOASSERTION",
+    "topics": [
+      "agent-skills",
+      "ai-writing",
+      "chinese",
+      "claude-skills",
+      "codex-skills",
+      "content-creation",
+      "copywriting",
+      "douyin",
+      "humanizer",
+      "prompt-engineering",
+      "short-video",
+      "skills",
+      "video-script",
+      "xiaohongshu"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-11-26T07:20:30Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-11-30",
+  "lastChecked": "2026-11-30",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "太上老君·AI炼丹炉：抖音/小红书短视频创作 Skill。不知道拍啥、不会写稿，丢给你的 AI：找对标拆爆款、选题、系列策划、口播稿、标题、复盘、去AI味。Claude Code / Codex 等 npx 一行安装，豆包等聊天智能体用 Bot 版。",
+    "Topics: agent-skills, ai-writing, chinese, claude-skills, codex-skills",
+    "GitHub stars: 702",
+    "Last pushed: 2026-11-26"
+  ],
+  "id": "candidate-tool-github-liuhaisi2026212-maker-taishang-laojun",
+  "canonicalKey": "tool:github:liuhaisi2026212-maker/taishang-laojun",
+  "firstDiscoveredAt": "2026-11-30",
+  "lastSeenAt": "2026-11-30",
+  "crawlRuns": [
+    {
+      "runId": "2026-11-30-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-11-30"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "taishang-laojun is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "太上老君·AI炼丹炉：抖音/小红书短视频创作 Skill。不知道拍啥、不会写稿，丢给你的 AI：找对标拆爆款、选题、系列策划、口播稿、标题、复盘、去AI味。Claude Code / Codex 等 npx 一行安装，豆包等聊天智能体用 Bot 版。",
+      "Topics: agent-skills, ai-writing, chinese, claude-skills, codex-skills",
+      "GitHub stars: 702"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-11-30",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "taishang-laojun",
+  "publishedAt": "2026-11-30"
+}

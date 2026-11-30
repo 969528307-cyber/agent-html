@@ -1,0 +1,114 @@
+{
+  "type": "tool",
+  "title": "aora-bot",
+  "summary": "Aora Bot：代码绘制的网页角色引擎。71 个角色、16 种脸、44 种动画状态、三种画风，另有 7 个节日主题共 122 个角色。支持 React、Web Component 与头像接口。（原 Emotion Ball 表情馆）",
+  "sourceUrl": "https://github.com/sam70361/aora-bot",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-app"
+  ],
+  "githubMetadata": {
+    "owner": "sam70361",
+    "repo": "aora-bot",
+    "fullName": "sam70361/aora-bot",
+    "stars": 700,
+    "license": "MIT",
+    "topics": [
+      "ai-agent",
+      "animation",
+      "avatar",
+      "bot",
+      "character",
+      "chatbot",
+      "desktop-pet",
+      "emotion",
+      "grok-bot",
+      "javascript",
+      "mascot",
+      "svg",
+      "svg-animation",
+      "vanilla-javascript"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-11-25T15:27:03Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-11-30",
+  "lastChecked": "2026-11-30",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Aora Bot：代码绘制的网页角色引擎。71 个角色、16 种脸、44 种动画状态、三种画风，另有 7 个节日主题共 122 个角色。支持 React、Web Component 与头像接口。（原 Emotion Ball 表情馆）",
+    "Topics: ai-agent, animation, avatar, bot, character",
+    "GitHub stars: 700",
+    "Last pushed: 2026-11-25"
+  ],
+  "id": "candidate-tool-github-sam70361-aora-bot",
+  "canonicalKey": "tool:github:sam70361/aora-bot",
+  "firstDiscoveredAt": "2026-11-30",
+  "lastSeenAt": "2026-11-30",
+  "crawlRuns": [
+    {
+      "runId": "2026-11-30-agent-app",
+      "module": "agent-app",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-11-30"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "aora-bot is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-app.",
+      "Aora Bot：代码绘制的网页角色引擎。71 个角色、16 种脸、44 种动画状态、三种画风，另有 7 个节日主题共 122 个角色。支持 React、Web Component 与头像接口。（原 Emotion Ball 表情馆）",
+      "Topics: ai-agent, animation, avatar, bot, character",
+      "GitHub stars: 700"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-11-30",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "aora-bot",
+  "publishedAt": "2026-11-30"
+}
