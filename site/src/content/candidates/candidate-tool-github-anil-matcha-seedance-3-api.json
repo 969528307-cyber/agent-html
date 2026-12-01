@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "Seedance-3-API",
+  "summary": "Seedance 3.0 API (Seedance 3 API) Python SDK & developer guide: Seedance 3.0 text-to-video, image-to-video, API key, Spicy — via MuAPI",
+  "sourceUrl": "https://github.com/Anil-matcha/Seedance-3-API",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "Anil-matcha",
+    "repo": "Seedance-3-API",
+    "fullName": "Anil-matcha/Seedance-3-API",
+    "stars": 2144,
+    "license": "MIT",
+    "topics": [
+      "ai-video",
+      "ai-video-generation",
+      "bytedance",
+      "generative-ai",
+      "image-to-video",
+      "mcp",
+      "muapi",
+      "python",
+      "python-sdk",
+      "seedance",
+      "seedance-3",
+      "seedance-3-0",
+      "seedance-3-0-api",
+      "seedance-3-0-spicy",
+      "seedance-3-api",
+      "seedance-3-spicy",
+      "seedance-api",
+      "text-to-video",
+      "video-api",
+      "video-generation"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-11-30T08:06:35Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-01",
+  "lastChecked": "2026-12-01",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Seedance 3.0 API (Seedance 3 API) Python SDK & developer guide: Seedance 3.0 text-to-video, image-to-video, API key, Spicy — via MuAPI",
+    "Topics: ai-video, ai-video-generation, bytedance, generative-ai, image-to-video",
+    "GitHub stars: 2144",
+    "Last pushed: 2026-11-30"
+  ],
+  "id": "candidate-tool-github-anil-matcha-seedance-3-api",
+  "canonicalKey": "tool:github:anil-matcha/seedance-3-api",
+  "firstDiscoveredAt": "2026-12-01",
+  "lastSeenAt": "2026-12-01",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-01-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-01"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "Seedance-3-API is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Seedance 3.0 API (Seedance 3 API) Python SDK & developer guide: Seedance 3.0 text-to-video, image-to-video, API key, Spicy — via MuAPI",
+      "Topics: ai-video, ai-video-generation, bytedance, generative-ai, image-to-video",
+      "GitHub stars: 2144"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-01",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "seedance-3-api",
+  "publishedAt": "2026-12-01"
+}

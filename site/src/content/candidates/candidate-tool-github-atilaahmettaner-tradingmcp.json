@@ -1,0 +1,112 @@
+{
+  "type": "tool",
+  "title": "tradingmcp",
+  "summary": "MCP server for market analysis in AI assistants: screeners, multi-timeframe technical analysis, backtests and sentiment for crypto, stocks, forex and futures. 39 tools. Self-host free, or use the hosted version, TradingMCP.",
+  "sourceUrl": "https://github.com/atilaahmettaner/tradingmcp",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "atilaahmettaner",
+    "repo": "tradingmcp",
+    "fullName": "atilaahmettaner/tradingmcp",
+    "stars": 5360,
+    "license": "MIT",
+    "topics": [
+      "claude-desktop",
+      "cryptocurrency",
+      "futures",
+      "market-data",
+      "mcp-server",
+      "mcp-tools",
+      "model-context-protocol",
+      "openclaw",
+      "stock-market",
+      "technical-analysis",
+      "trading-mcp",
+      "trading-strategies"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-01T03:46:21Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-01",
+  "lastChecked": "2026-12-01",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "MCP server for market analysis in AI assistants: screeners, multi-timeframe technical analysis, backtests and sentiment for crypto, stocks, forex and futures. 39 tools. Self-host free, or use the host",
+    "Topics: claude-desktop, cryptocurrency, futures, market-data, mcp-server",
+    "GitHub stars: 5360",
+    "Last pushed: 2026-12-01"
+  ],
+  "id": "candidate-tool-github-atilaahmettaner-tradingmcp",
+  "canonicalKey": "tool:github:atilaahmettaner/tradingmcp",
+  "firstDiscoveredAt": "2026-12-01",
+  "lastSeenAt": "2026-12-01",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-01-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-01"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "tradingmcp is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "MCP server for market analysis in AI assistants: screeners, multi-timeframe technical analysis, backtests and sentiment for crypto, stocks, forex and futures. 39 tools. Self-host free, or use the host",
+      "Topics: claude-desktop, cryptocurrency, futures, market-data, mcp-server",
+      "GitHub stars: 5360"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-01",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "tradingmcp",
+  "publishedAt": "2026-12-01"
+}
