@@ -1,0 +1,108 @@
+{
+  "type": "tool",
+  "title": "anymove",
+  "summary": "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
+  "sourceUrl": "https://github.com/patch-gg/anymove",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "patch-gg",
+    "repo": "anymove",
+    "fullName": "patch-gg/anymove",
+    "stars": 701,
+    "license": "Apache-2.0",
+    "topics": [
+      "agent-skills",
+      "animation",
+      "blender",
+      "claude-code-plugin",
+      "dinov2",
+      "gamedev",
+      "generative-ai",
+      "motion-capture"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-11-13T08:43:41Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-02",
+  "lastChecked": "2026-12-02",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
+    "Topics: agent-skills, animation, blender, claude-code-plugin, dinov2",
+    "GitHub stars: 701",
+    "Last pushed: 2026-11-13"
+  ],
+  "id": "candidate-tool-github-patch-gg-anymove",
+  "canonicalKey": "tool:github:patch-gg/anymove",
+  "firstDiscoveredAt": "2026-12-02",
+  "lastSeenAt": "2026-12-02",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-02-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-02"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "anymove is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "Motion capture for any creature from one AI video: two cameras in one frame, a DINOv2 joint reader, the rig fitted in both views, a GLB out.",
+      "Topics: agent-skills, animation, blender, claude-code-plugin, dinov2",
+      "GitHub stars: 701"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-02",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "anymove",
+  "publishedAt": "2026-12-02"
+}

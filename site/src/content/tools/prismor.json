@@ -1,0 +1,69 @@
+{
+  "id": "prismor",
+  "name": "prismor",
+  "type": "workflow",
+  "status": "published",
+  "summary": " Self-hosted runtime control plane for AI agents. Observe or HITL approve or Block rogue tool calls before it executes: secret leaks, prompt injection, supply chain etc in a local dashboard. Agent agnostic (Claude, codex, langchain etc.)",
+  "description": " Self-hosted runtime control plane for AI agents. Observe or HITL approve or Block rogue tool calls before it executes: secret leaks, prompt injection, supply chain etc in a local dashboard. Agent agnostic (Claude, codex, langchain etc.)",
+  "category": [
+    "mcp"
+  ],
+  "compatibleAgents": [],
+  "officialLinks": [
+    {
+      "label": "Official source",
+      "url": "https://github.com/PrismorSec/prismor",
+      "kind": "source"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/PrismorSec/prismor",
+      "kind": "github"
+    },
+    {
+      "label": "Docs / README",
+      "url": "https://github.com/PrismorSec/prismor#readme",
+      "kind": "docs"
+    },
+    {
+      "label": "Quick start",
+      "url": "https://github.com/PrismorSec/prismor#readme",
+      "kind": "quickstart"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/PrismorSec/prismor/releases",
+      "kind": "releases"
+    }
+  ],
+  "installSummary": "Use the official project links for current install and setup instructions. Generated pages do not mirror commands automatically.",
+  "installSteps": [],
+  "highlights": [
+    " Self-hosted runtime control plane for AI agents. Observe or HITL approve or Block rogue tool calls before it executes: secret leaks, prompt injection, supply chain etc in a local dashboard. Agent agn",
+    "Topics: agent-control-plane, agent-security, agents, ai-agents, ai-governance",
+    "GitHub stars: 883",
+    "Last pushed: 2026-12-02"
+  ],
+  "configuration": [],
+  "verificationSteps": [],
+  "securityNotes": [
+    "Generated from source metadata; confirm operational details in the official project before adopting it.",
+    "Review the upstream license, maintenance activity, and issue history before using it in production."
+  ],
+  "maintenanceNotes": [
+    "Source repository last pushed at 2026-12-02T14:57:47Z."
+  ],
+  "requirements": [],
+  "sourceUrl": "https://github.com/PrismorSec/prismor",
+  "repoUrl": "https://github.com/PrismorSec/prismor",
+  "license": "Apache-2.0",
+  "stars": 883,
+  "lastUpdated": "2026-12-02T14:57:47Z",
+  "lastChecked": "2026-12-02",
+  "publishedAt": "2026-12-02",
+  "featured": false,
+  "trendingScore": 0,
+  "relatedLearn": [],
+  "relatedSignals": [],
+  "relatedTools": []
+}

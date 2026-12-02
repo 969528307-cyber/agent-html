@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "rakazo",
+  "summary": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+  "sourceUrl": "https://github.com/elie222/rakazo",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "elie222",
+    "repo": "rakazo",
+    "fullName": "elie222/rakazo",
+    "stars": 10783,
+    "license": "Apache-2.0",
+    "topics": [
+      "ai-agents",
+      "ai-assistant",
+      "autonomous-agents",
+      "chatgpt",
+      "claude",
+      "docker",
+      "electron",
+      "exact",
+      "expo",
+      "grok",
+      "grok-bot",
+      "grok-bot-alternative",
+      "hermes-agent",
+      "llm",
+      "mcp",
+      "open-source",
+      "openclaw-alternative",
+      "personal-assistant",
+      "self-hosted",
+      "typescript"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-02T15:43:08Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-02",
+  "lastChecked": "2026-12-02",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+    "Topics: ai-agents, ai-assistant, autonomous-agents, chatgpt, claude",
+    "GitHub stars: 10783",
+    "Last pushed: 2026-12-02"
+  ],
+  "id": "candidate-tool-github-elie222-rakazo",
+  "canonicalKey": "tool:github:elie222/rakazo",
+  "firstDiscoveredAt": "2026-12-02",
+  "lastSeenAt": "2026-12-02",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-02-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-02"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "rakazo is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Open-source Grok Bot alternative. Choose your own model and sandbox.",
+      "Topics: ai-agents, ai-assistant, autonomous-agents, chatgpt, claude",
+      "GitHub stars: 10783"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-02",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "rakazo",
+  "publishedAt": "2026-12-02"
+}

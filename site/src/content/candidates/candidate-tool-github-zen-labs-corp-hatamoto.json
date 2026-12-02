@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "hatamoto",
+  "summary": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
+  "sourceUrl": "https://github.com/Zen-Labs-Corp/hatamoto",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "Zen-Labs-Corp",
+    "repo": "hatamoto",
+    "fullName": "Zen-Labs-Corp/hatamoto",
+    "stars": 707,
+    "license": "Apache-2.0",
+    "topics": [
+      "aeo",
+      "api",
+      "cms",
+      "extism",
+      "geo",
+      "go",
+      "golang",
+      "headless-cms",
+      "htmx",
+      "mcp",
+      "mcp-server",
+      "open-source",
+      "postgres",
+      "sdk",
+      "self-hosted",
+      "seo",
+      "wasm",
+      "wazero",
+      "webassembly",
+      "wordpress-alternative"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-01T08:43:01Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-02",
+  "lastChecked": "2026-12-02",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
+    "Topics: aeo, api, cms, extism, geo",
+    "GitHub stars: 707",
+    "Last pushed: 2026-12-01"
+  ],
+  "id": "candidate-tool-github-zen-labs-corp-hatamoto",
+  "canonicalKey": "tool:github:zen-labs-corp/hatamoto",
+  "firstDiscoveredAt": "2026-12-02",
+  "lastSeenAt": "2026-12-02",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-02-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-02"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "hatamoto is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
+      "Topics: aeo, api, cms, extism, geo",
+      "GitHub stars: 707"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-02",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "hatamoto",
+  "publishedAt": "2026-12-02"
+}

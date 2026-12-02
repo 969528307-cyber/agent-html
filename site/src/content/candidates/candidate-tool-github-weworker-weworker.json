@@ -1,0 +1,116 @@
+{
+  "type": "tool",
+  "title": "WeWorker",
+  "summary": "Open-source desktop AI agent that takes real actions on websites — 33 adapters for mail, shopping, social, and more.",
+  "sourceUrl": "https://github.com/WeWorker/WeWorker",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-app"
+  ],
+  "githubMetadata": {
+    "owner": "WeWorker",
+    "repo": "WeWorker",
+    "fullName": "WeWorker/WeWorker",
+    "stars": 730,
+    "license": "Apache-2.0",
+    "topics": [
+      "adapter",
+      "ai-agent",
+      "ai-automation",
+      "browser-agent",
+      "browser-automation",
+      "browser-extension",
+      "browsercli",
+      "chrome-extension",
+      "desktop-agent",
+      "electron",
+      "llm",
+      "local-first",
+      "open-source",
+      "web-automation",
+      "web-cli",
+      "web-client"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-02T14:57:09Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-02",
+  "lastChecked": "2026-12-02",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Open-source desktop AI agent that takes real actions on websites — 33 adapters for mail, shopping, social, and more.",
+    "Topics: adapter, ai-agent, ai-automation, browser-agent, browser-automation",
+    "GitHub stars: 730",
+    "Last pushed: 2026-12-02"
+  ],
+  "id": "candidate-tool-github-weworker-weworker",
+  "canonicalKey": "tool:github:weworker/weworker",
+  "firstDiscoveredAt": "2026-12-02",
+  "lastSeenAt": "2026-12-02",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-02-agent-app",
+      "module": "agent-app",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-02"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "WeWorker is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-app.",
+      "Open-source desktop AI agent that takes real actions on websites — 33 adapters for mail, shopping, social, and more.",
+      "Topics: adapter, ai-agent, ai-automation, browser-agent, browser-automation",
+      "GitHub stars: 730"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-02",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "weworker",
+  "publishedAt": "2026-12-02"
+}
