@@ -1,0 +1,119 @@
+{
+  "type": "tool",
+  "title": "shader-skills",
+  "summary": "Procedural GLSL for AI coding agents. Includes 197 distinct function names across 21 modules, 27 interactive Shadertoy/WebGL2 studies, two WebGPU worlds, a shader bundler and a checker.",
+  "sourceUrl": "https://github.com/gokayfem/shader-skills",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "gokayfem",
+    "repo": "shader-skills",
+    "fullName": "gokayfem/shader-skills",
+    "stars": 725,
+    "license": "MIT",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "codex",
+      "computer-graphics",
+      "cursor",
+      "gemini-cli",
+      "generative-art",
+      "github-copilot",
+      "glsl",
+      "noise",
+      "procedural-art",
+      "procedural-generation",
+      "raymarching",
+      "shaders",
+      "shadertoy",
+      "signed-distance-functions",
+      "terrain-generation",
+      "webgl",
+      "webgl2"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-11-28T16:49:52Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-03",
+  "lastChecked": "2026-12-03",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Procedural GLSL for AI coding agents. Includes 197 distinct function names across 21 modules, 27 interactive Shadertoy/WebGL2 studies, two WebGPU worlds, a shader bundler and a checker.",
+    "Topics: agent-skills, claude-code, codex, computer-graphics, cursor",
+    "GitHub stars: 725",
+    "Last pushed: 2026-11-28"
+  ],
+  "id": "candidate-tool-github-gokayfem-shader-skills",
+  "canonicalKey": "tool:github:gokayfem/shader-skills",
+  "firstDiscoveredAt": "2026-12-03",
+  "lastSeenAt": "2026-12-03",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-03-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-03"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "shader-skills is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "Procedural GLSL for AI coding agents. Includes 197 distinct function names across 21 modules, 27 interactive Shadertoy/WebGL2 studies, two WebGPU worlds, a shader bundler and a checker.",
+      "Topics: agent-skills, claude-code, codex, computer-graphics, cursor",
+      "GitHub stars: 725"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-03",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "shader-skills",
+  "publishedAt": "2026-12-03"
+}
