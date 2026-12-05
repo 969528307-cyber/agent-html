@@ -1,0 +1,116 @@
+{
+  "type": "tool",
+  "title": "open-artifacts",
+  "summary": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+  "sourceUrl": "https://github.com/openartifactsai/open-artifacts",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "openartifactsai",
+    "repo": "open-artifacts",
+    "fullName": "openartifactsai/open-artifacts",
+    "stars": 1003,
+    "license": "Apache-2.0",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "artifacts",
+      "claude-artifacts",
+      "claude-code",
+      "claude-design",
+      "codex",
+      "coding-agent",
+      "cursor",
+      "design-tools",
+      "dsh-plugin",
+      "dsh-plugins",
+      "github-copilot",
+      "local-first",
+      "mcp",
+      "mcp-apps"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-05T01:21:02Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-05",
+  "lastChecked": "2026-12-05",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+    "Topics: agent-skills, ai-agents, artifacts, claude-artifacts, claude-code",
+    "GitHub stars: 1003",
+    "Last pushed: 2026-12-05"
+  ],
+  "id": "candidate-tool-github-openartifactsai-open-artifacts",
+  "canonicalKey": "tool:github:openartifactsai/open-artifacts",
+  "firstDiscoveredAt": "2026-12-05",
+  "lastSeenAt": "2026-12-05",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-05-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-05"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "open-artifacts is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "Topics: agent-skills, ai-agents, artifacts, claude-artifacts, claude-code",
+      "GitHub stars: 1003"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "publishedAs": "open-artifacts",
+  "publishedAt": "2026-12-05",
+  "reviewedAt": "2026-12-05",
+  "reviewedBy": "local-review"
+}

@@ -1,0 +1,102 @@
+{
+  "type": "tool",
+  "title": "tokensave-cli",
+  "summary": "Local code intelligence MCP server and CLI for AI coding agents. Indexes your repository into a knowledge graph of symbols, calls and types, so agents explore code with fewer tokens and tool calls. 80+ tools, 50+ languages, 12+ agent integrations. Your code never leaves your machine.",
+  "sourceUrl": "https://github.com/tokensave-dev/tokensave-cli",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "tokensave-dev",
+    "repo": "tokensave-cli",
+    "fullName": "tokensave-dev/tokensave-cli",
+    "stars": 766,
+    "license": "MIT",
+    "topics": [
+      "mcp-server",
+      "rust"
+    ],
+    "defaultBranch": "master",
+    "lastPushedAt": "2026-12-04T18:51:46Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-05",
+  "lastChecked": "2026-12-05",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Local code intelligence MCP server and CLI for AI coding agents. Indexes your repository into a knowledge graph of symbols, calls and types, so agents explore code with fewer tokens and tool calls. 80",
+    "Topics: mcp-server, rust",
+    "GitHub stars: 766",
+    "Last pushed: 2026-12-04"
+  ],
+  "id": "candidate-tool-github-tokensave-dev-tokensave-cli",
+  "canonicalKey": "tool:github:tokensave-dev/tokensave-cli",
+  "firstDiscoveredAt": "2026-12-05",
+  "lastSeenAt": "2026-12-05",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-05-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-05"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "tokensave-cli is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Local code intelligence MCP server and CLI for AI coding agents. Indexes your repository into a knowledge graph of symbols, calls and types, so agents explore code with fewer tokens and tool calls. 80",
+      "Topics: mcp-server, rust",
+      "GitHub stars: 766"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-05",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "tokensave-cli",
+  "publishedAt": "2026-12-05"
+}
