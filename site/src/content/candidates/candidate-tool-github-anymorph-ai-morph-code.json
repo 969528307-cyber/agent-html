@@ -1,0 +1,117 @@
+{
+  "type": "tool",
+  "title": "morph-code",
+  "summary": "Native macOS SwiftUI + pure-Go coding agent studio with built-in Live Web Preview, Git worktrees, PTY terminal, and Antigravity (agy) / Claude Code / Codex / OpenAI-compatible support.",
+  "sourceUrl": "https://github.com/anymorph-ai/morph-code",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "anymorph-ai",
+    "repo": "morph-code",
+    "fullName": "anymorph-ai/morph-code",
+    "stars": 4052,
+    "license": "MIT",
+    "topics": [
+      "agent",
+      "ai-coding",
+      "claude",
+      "claude-code",
+      "codex",
+      "codingagent",
+      "free",
+      "gemini",
+      "golang",
+      "local",
+      "lovable",
+      "macos",
+      "mcp",
+      "morph-code",
+      "qwen",
+      "swiftui",
+      "web-builder"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-06T13:55:23Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-07",
+  "lastChecked": "2026-12-07",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Native macOS SwiftUI + pure-Go coding agent studio with built-in Live Web Preview, Git worktrees, PTY terminal, and Antigravity (agy) / Claude Code / Codex / OpenAI-compatible support.",
+    "Topics: agent, ai-coding, claude, claude-code, codex",
+    "GitHub stars: 4052",
+    "Last pushed: 2026-12-06"
+  ],
+  "id": "candidate-tool-github-anymorph-ai-morph-code",
+  "canonicalKey": "tool:github:anymorph-ai/morph-code",
+  "firstDiscoveredAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-07-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-07"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "morph-code is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Native macOS SwiftUI + pure-Go coding agent studio with built-in Live Web Preview, Git worktrees, PTY terminal, and Antigravity (agy) / Claude Code / Codex / OpenAI-compatible support.",
+      "Topics: agent, ai-coding, claude, claude-code, codex",
+      "GitHub stars: 4052"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-07",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "morph-code",
+  "publishedAt": "2026-12-07"
+}

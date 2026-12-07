@@ -1,0 +1,115 @@
+{
+  "type": "tool",
+  "title": "Tianshu-harness",
+  "summary": "天枢harness是一个的终端编程智能体，它要回答的核心问题是：模型何以稳定地交付——目标不漂移、完成有证据、验证有闭环，不说\"应该修好了\"。为此它在模型与真实世界之间建立一层认知执行环境（CVM），把目标、状态、证据、资源、权限与终止条件从对话历史中外部化，由运行时持续管理。同时对deepseek v4极度优化。",
+  "sourceUrl": "https://github.com/Primordial-Order/Tianshu-harness",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-app"
+  ],
+  "githubMetadata": {
+    "owner": "Primordial-Order",
+    "repo": "Tianshu-harness",
+    "fullName": "Primordial-Order/Tianshu-harness",
+    "stars": 1384,
+    "license": "Apache-2.0",
+    "topics": [
+      "agent-harness",
+      "ai-agent",
+      "cli",
+      "coding-agent",
+      "context-management",
+      "deepseek",
+      "gui",
+      "harness",
+      "harness-engineering",
+      "loop-engineering",
+      "personal-ai-assistant",
+      "super-agent",
+      "tianshu",
+      "tianshu-harness",
+      "tui"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-11-26T17:30:26Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-07",
+  "lastChecked": "2026-12-07",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "天枢harness是一个的终端编程智能体，它要回答的核心问题是：模型何以稳定地交付——目标不漂移、完成有证据、验证有闭环，不说\"应该修好了\"。为此它在模型与真实世界之间建立一层认知执行环境（CVM），把目标、状态、证据、资源、权限与终止条件从对话历史中外部化，由运行时持续管理。同时对deepseek v4极度优化。",
+    "Topics: agent-harness, ai-agent, cli, coding-agent, context-management",
+    "GitHub stars: 1384",
+    "Last pushed: 2026-11-26"
+  ],
+  "id": "candidate-tool-github-primordial-order-tianshu-harness",
+  "canonicalKey": "tool:github:primordial-order/tianshu-harness",
+  "firstDiscoveredAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-07-agent-app",
+      "module": "agent-app",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-07"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "Tianshu-harness is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-app.",
+      "天枢harness是一个的终端编程智能体，它要回答的核心问题是：模型何以稳定地交付——目标不漂移、完成有证据、验证有闭环，不说\"应该修好了\"。为此它在模型与真实世界之间建立一层认知执行环境（CVM），把目标、状态、证据、资源、权限与终止条件从对话历史中外部化，由运行时持续管理。同时对deepseek v4极度优化。",
+      "Topics: agent-harness, ai-agent, cli, coding-agent, context-management",
+      "GitHub stars: 1384"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "publishedAs": "tianshu-harness",
+  "publishedAt": "2026-12-07",
+  "reviewedAt": "2026-12-07",
+  "reviewedBy": "local-review"
+}

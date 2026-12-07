@@ -1,0 +1,108 @@
+{
+  "type": "tool",
+  "title": "luanyujia-workbench",
+  "summary": "多场景 AI 工作台：六层总纲 + 拓扑连线图 + 公开版工作台模板（四场景可跑，源码照搬即用）+ 记忆机制。配套集市：https://www.mydsh.xyz 。作者：https://linyujia.me 。注意：不是装完就能用，场景要按自己的内容调试。",
+  "sourceUrl": "https://github.com/mashanglinyu/luanyujia-workbench",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-app"
+  ],
+  "githubMetadata": {
+    "owner": "mashanglinyu",
+    "repo": "luanyujia-workbench",
+    "fullName": "mashanglinyu/luanyujia-workbench",
+    "stars": 706,
+    "license": "MIT",
+    "topics": [
+      "ai-agent",
+      "deepseek",
+      "electron",
+      "mcp",
+      "memory",
+      "multi-scene",
+      "topology",
+      "workbench"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-04T08:45:33Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-07",
+  "lastChecked": "2026-12-07",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "多场景 AI 工作台：六层总纲 + 拓扑连线图 + 公开版工作台模板（四场景可跑，源码照搬即用）+ 记忆机制。配套集市：https://www.mydsh.xyz 。作者：https://linyujia.me 。注意：不是装完就能用，场景要按自己的内容调试。",
+    "Topics: ai-agent, deepseek, electron, mcp, memory",
+    "GitHub stars: 706",
+    "Last pushed: 2026-12-04"
+  ],
+  "id": "candidate-tool-github-mashanglinyu-luanyujia-workbench",
+  "canonicalKey": "tool:github:mashanglinyu/luanyujia-workbench",
+  "firstDiscoveredAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-07-agent-app",
+      "module": "agent-app",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-07"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "luanyujia-workbench is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-app.",
+      "多场景 AI 工作台：六层总纲 + 拓扑连线图 + 公开版工作台模板（四场景可跑，源码照搬即用）+ 记忆机制。配套集市：https://www.mydsh.xyz 。作者：https://linyujia.me 。注意：不是装完就能用，场景要按自己的内容调试。",
+      "Topics: ai-agent, deepseek, electron, mcp, memory",
+      "GitHub stars: 706"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-07",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "luanyujia-workbench",
+  "publishedAt": "2026-12-07"
+}

@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "Tools3000",
+  "summary": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
+  "sourceUrl": "https://github.com/yuan278501381/Tools3000",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "yuan278501381",
+    "repo": "Tools3000",
+    "fullName": "yuan278501381/Tools3000",
+    "stars": 749,
+    "license": "GPL-3.0",
+    "topics": [
+      "clipboard-manager",
+      "cpp",
+      "file-search",
+      "image-viewer",
+      "launcher",
+      "mcp-server",
+      "mouse-gestures",
+      "ocr",
+      "powertoys",
+      "productivity",
+      "quicklook",
+      "rust",
+      "screen-recorder",
+      "screenshot",
+      "text-expander",
+      "translate",
+      "window-manager",
+      "windows",
+      "windows-11",
+      "windows-utilities"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-06T17:07:15Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-07",
+  "lastChecked": "2026-12-07",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline",
+    "Topics: clipboard-manager, cpp, file-search, image-viewer, launcher",
+    "GitHub stars: 749",
+    "Last pushed: 2026-12-06"
+  ],
+  "id": "candidate-tool-github-yuan278501381-tools3000",
+  "canonicalKey": "tool:github:yuan278501381/tools3000",
+  "firstDiscoveredAt": "2026-12-07",
+  "lastSeenAt": "2026-12-07",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-07-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-07"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "Tools3000 is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline",
+      "Topics: clipboard-manager, cpp, file-search, image-viewer, launcher",
+      "GitHub stars: 749"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-07",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "tools3000",
+  "publishedAt": "2026-12-07"
+}
