@@ -1,0 +1,112 @@
+{
+  "type": "tool",
+  "title": "codex-host",
+  "summary": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+  "sourceUrl": "https://github.com/BytePioneer-AI/codex-host",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-app"
+  ],
+  "githubMetadata": {
+    "owner": "BytePioneer-AI",
+    "repo": "codex-host",
+    "fullName": "BytePioneer-AI/codex-host",
+    "stars": 3823,
+    "license": "LGPL-3.0",
+    "topics": [
+      "agent-orchestration",
+      "ai-coding",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "codex-desktop",
+      "codex-host",
+      "codexhost",
+      "coding-agent",
+      "group-chat",
+      "multi-agent",
+      "pi-agent"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-08T05:44:29Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-08",
+  "lastChecked": "2026-12-08",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+    "Topics: agent-orchestration, ai-coding, antigravity, claude-code, codex",
+    "GitHub stars: 3823",
+    "Last pushed: 2026-12-08"
+  ],
+  "id": "candidate-tool-github-bytepioneer-ai-codex-host",
+  "canonicalKey": "tool:github:bytepioneer-ai/codex-host",
+  "firstDiscoveredAt": "2026-12-08",
+  "lastSeenAt": "2026-12-08",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-08-agent-app",
+      "module": "agent-app",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-08"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "codex-host is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-app.",
+      "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+      "Topics: agent-orchestration, ai-coding, antigravity, claude-code, codex",
+      "GitHub stars: 3823"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-08",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "codex-host",
+  "publishedAt": "2026-12-08"
+}

@@ -1,0 +1,115 @@
+{
+  "type": "tool",
+  "title": "conductor",
+  "summary": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
+  "sourceUrl": "https://github.com/conductor-oss/conductor",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-framework"
+  ],
+  "githubMetadata": {
+    "owner": "conductor-oss",
+    "repo": "conductor",
+    "fullName": "conductor-oss/conductor",
+    "stars": 32549,
+    "license": "Apache-2.0",
+    "topics": [
+      "agent-framework",
+      "agent-orchestration",
+      "agentic-workflow",
+      "distributed-systems",
+      "durable-execution",
+      "java",
+      "javascript",
+      "microservice-orchestration",
+      "orchestration-engine",
+      "orchestrator",
+      "reactjs",
+      "spring-boot",
+      "workflow-engine",
+      "workflow-management",
+      "workflows"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-08T03:36:43Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-08",
+  "lastChecked": "2026-12-08",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
+    "Topics: agent-framework, agent-orchestration, agentic-workflow, distributed-systems, durable-execution",
+    "GitHub stars: 32549",
+    "Last pushed: 2026-12-08"
+  ],
+  "id": "candidate-tool-github-conductor-oss-conductor",
+  "canonicalKey": "tool:github:conductor-oss/conductor",
+  "firstDiscoveredAt": "2026-12-08",
+  "lastSeenAt": "2026-12-08",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-08-agent-framework",
+      "module": "agent-framework",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-08"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "conductor is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-framework.",
+      "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
+      "Topics: agent-framework, agent-orchestration, agentic-workflow, distributed-systems, durable-execution",
+      "GitHub stars: 32549"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-08",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "conductor",
+  "publishedAt": "2026-12-08"
+}
