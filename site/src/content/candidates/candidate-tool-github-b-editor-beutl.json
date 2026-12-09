@@ -1,0 +1,118 @@
+{
+  "type": "tool",
+  "title": "beutl",
+  "summary": "Motion graphics & video compositing software where humans and AI agents edit the same timeline.",
+  "sourceUrl": "https://github.com/b-editor/beutl",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "b-editor",
+    "repo": "beutl",
+    "fullName": "b-editor/beutl",
+    "stars": 1253,
+    "license": "MIT",
+    "topics": [
+      "ai-agent",
+      "avalonia",
+      "compositing",
+      "csharp",
+      "dotnet",
+      "ffmpeg",
+      "gpu-accelerated",
+      "mcp",
+      "model-context-protocol",
+      "motion-graphics",
+      "node-based",
+      "node-graph",
+      "shaders",
+      "vfx",
+      "video-compositing",
+      "video-editing",
+      "video-editor",
+      "vulkan"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-09T04:07:31Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-09",
+  "lastChecked": "2026-12-09",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Motion graphics & video compositing software where humans and AI agents edit the same timeline.",
+    "Topics: ai-agent, avalonia, compositing, csharp, dotnet",
+    "GitHub stars: 1253",
+    "Last pushed: 2026-12-09"
+  ],
+  "id": "candidate-tool-github-b-editor-beutl",
+  "canonicalKey": "tool:github:b-editor/beutl",
+  "firstDiscoveredAt": "2026-12-09",
+  "lastSeenAt": "2026-12-09",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-09-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-09"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "beutl is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Motion graphics & video compositing software where humans and AI agents edit the same timeline.",
+      "Topics: ai-agent, avalonia, compositing, csharp, dotnet",
+      "GitHub stars: 1253"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-09",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "beutl",
+  "publishedAt": "2026-12-09"
+}

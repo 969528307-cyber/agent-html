@@ -1,0 +1,119 @@
+{
+  "type": "tool",
+  "title": "awesome-blender",
+  "summary": "🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.",
+  "sourceUrl": "https://github.com/agmmnn/awesome-blender",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "agmmnn",
+    "repo": "awesome-blender",
+    "fullName": "agmmnn/awesome-blender",
+    "stars": 7898,
+    "license": "CC0-1.0",
+    "topics": [
+      "3d",
+      "3d-assets",
+      "3d-modeling",
+      "3d-models",
+      "awesome",
+      "awesome-list",
+      "blender",
+      "blender-addon",
+      "blender-extension",
+      "blender-mcp",
+      "blender-python",
+      "blender-scripts",
+      "blender3d",
+      "bpy",
+      "computer-graphics",
+      "gamedev",
+      "geometry-nodes",
+      "list",
+      "mcp"
+    ],
+    "defaultBranch": "master",
+    "lastPushedAt": "2026-12-08T22:58:39Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-09",
+  "lastChecked": "2026-12-09",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.",
+    "Topics: 3d, 3d-assets, 3d-modeling, 3d-models, awesome",
+    "GitHub stars: 7898",
+    "Last pushed: 2026-12-08"
+  ],
+  "id": "candidate-tool-github-agmmnn-awesome-blender",
+  "canonicalKey": "tool:github:agmmnn/awesome-blender",
+  "firstDiscoveredAt": "2026-12-09",
+  "lastSeenAt": "2026-12-09",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-09-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-09"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "awesome-blender is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "🪐 A curated list of awesome Blender add-ons, AI/MCP tools, tutorials, and 3D resources.",
+      "Topics: 3d, 3d-assets, 3d-modeling, 3d-models, awesome",
+      "GitHub stars: 7898"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-09",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "awesome-blender",
+  "publishedAt": "2026-12-09"
+}

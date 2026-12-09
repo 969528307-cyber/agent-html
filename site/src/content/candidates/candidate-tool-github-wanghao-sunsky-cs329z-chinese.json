@@ -1,0 +1,115 @@
+{
+  "type": "tool",
+  "title": "cs329z-chinese",
+  "summary": "斯坦福 Stanford CS329Z Engineering AI Agents 中文教程：面向 Python 开发者的 AI 智能体课程，19 讲与 4 项实践，涵盖 LLM、RAG、工具调用、记忆、多智能体、评测与安全。完整 Markdown、在线与离线 HTML。Chinese course notes.",
+  "sourceUrl": "https://github.com/wanghao-SunSky/cs329z-chinese",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-framework"
+  ],
+  "githubMetadata": {
+    "owner": "wanghao-SunSky",
+    "repo": "cs329z-chinese",
+    "fullName": "wanghao-SunSky/cs329z-chinese",
+    "stars": 701,
+    "license": "",
+    "topics": [
+      "agent-memory",
+      "agentic-ai",
+      "ai-agents",
+      "chinese",
+      "chinese-tutorial",
+      "course-notes",
+      "cs329z",
+      "engineering-ai-agents",
+      "llm",
+      "llm-evaluation",
+      "multi-agent",
+      "python",
+      "rag",
+      "stanford",
+      "tutorial"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-11-06T09:43:12Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-09",
+  "lastChecked": "2026-12-09",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "斯坦福 Stanford CS329Z Engineering AI Agents 中文教程：面向 Python 开发者的 AI 智能体课程，19 讲与 4 项实践，涵盖 LLM、RAG、工具调用、记忆、多智能体、评测与安全。完整 Markdown、在线与离线 HTML。Chinese course notes.",
+    "Topics: agent-memory, agentic-ai, ai-agents, chinese, chinese-tutorial",
+    "GitHub stars: 701",
+    "Last pushed: 2026-11-06"
+  ],
+  "id": "candidate-tool-github-wanghao-sunsky-cs329z-chinese",
+  "canonicalKey": "tool:github:wanghao-sunsky/cs329z-chinese",
+  "firstDiscoveredAt": "2026-12-09",
+  "lastSeenAt": "2026-12-09",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-09-agent-framework",
+      "module": "agent-framework",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-09"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "cs329z-chinese is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-framework.",
+      "斯坦福 Stanford CS329Z Engineering AI Agents 中文教程：面向 Python 开发者的 AI 智能体课程，19 讲与 4 项实践，涵盖 LLM、RAG、工具调用、记忆、多智能体、评测与安全。完整 Markdown、在线与离线 HTML。Chinese course notes.",
+      "Topics: agent-memory, agentic-ai, ai-agents, chinese, chinese-tutorial",
+      "GitHub stars: 701"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-09",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "cs329z-chinese",
+  "publishedAt": "2026-12-09"
+}

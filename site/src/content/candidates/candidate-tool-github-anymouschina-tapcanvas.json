@@ -1,0 +1,115 @@
+{
+  "type": "tool",
+  "title": "TapCanvas",
+  "summary": "Agent-native infinite canvas for AI film, anime drama & commercial video — one-click end-to-end production (1.84M+ verified Douyin views) | 面向 AI 影视、漫剧与商业短片的 Agent 原生无限画布",
+  "sourceUrl": "https://github.com/anymouschina/TapCanvas",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-app"
+  ],
+  "githubMetadata": {
+    "owner": "anymouschina",
+    "repo": "TapCanvas",
+    "fullName": "anymouschina/TapCanvas",
+    "stars": 746,
+    "license": "MIT",
+    "topics": [
+      "ai-agent",
+      "ai-video",
+      "aigc",
+      "canvas",
+      "free",
+      "infinite-canvas",
+      "minimax-h3",
+      "multimodal",
+      "open",
+      "react-flow",
+      "seedance",
+      "seedance-2",
+      "short-drama",
+      "typescript",
+      "workflow"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-09T03:32:26Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-09",
+  "lastChecked": "2026-12-09",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Agent-native infinite canvas for AI film, anime drama & commercial video — one-click end-to-end production (1.84M+ verified Douyin views) | 面向 AI 影视、漫剧与商业短片的 Agent 原生无限画布",
+    "Topics: ai-agent, ai-video, aigc, canvas, free",
+    "GitHub stars: 746",
+    "Last pushed: 2026-12-09"
+  ],
+  "id": "candidate-tool-github-anymouschina-tapcanvas",
+  "canonicalKey": "tool:github:anymouschina/tapcanvas",
+  "firstDiscoveredAt": "2026-12-09",
+  "lastSeenAt": "2026-12-09",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-09-agent-app",
+      "module": "agent-app",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-09"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "TapCanvas is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-app.",
+      "Agent-native infinite canvas for AI film, anime drama & commercial video — one-click end-to-end production (1.84M+ verified Douyin views) | 面向 AI 影视、漫剧与商业短片的 Agent 原生无限画布",
+      "Topics: ai-agent, ai-video, aigc, canvas, free",
+      "GitHub stars: 746"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-09",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "tapcanvas",
+  "publishedAt": "2026-12-09"
+}

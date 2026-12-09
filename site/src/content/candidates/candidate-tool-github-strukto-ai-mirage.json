@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "mirage",
+  "summary": "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
+  "sourceUrl": "https://github.com/strukto-ai/mirage",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "strukto-ai",
+    "repo": "mirage",
+    "fullName": "strukto-ai/mirage",
+    "stars": 4025,
+    "license": "Apache-2.0",
+    "topics": [
+      "agent-sandbox",
+      "agent-tools",
+      "ai-agents",
+      "bash",
+      "claude-code",
+      "dsh-plugin",
+      "filesystem",
+      "fuse",
+      "herdr-plugin",
+      "llm-agents",
+      "mcp",
+      "openai-agents",
+      "python",
+      "sandbox",
+      "shell",
+      "terminal",
+      "typescript",
+      "vfs",
+      "virtual-filesystem",
+      "virtual-terminal"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-09T01:36:31Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-09",
+  "lastChecked": "2026-12-09",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
+    "Topics: agent-sandbox, agent-tools, ai-agents, bash, claude-code",
+    "GitHub stars: 4025",
+    "Last pushed: 2026-12-09"
+  ],
+  "id": "candidate-tool-github-strukto-ai-mirage",
+  "canonicalKey": "tool:github:strukto-ai/mirage",
+  "firstDiscoveredAt": "2026-12-09",
+  "lastSeenAt": "2026-12-09",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-09-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-09"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "mirage is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
+      "Topics: agent-sandbox, agent-tools, ai-agents, bash, claude-code",
+      "GitHub stars: 4025"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-09",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "mirage",
+  "publishedAt": "2026-12-09"
+}
