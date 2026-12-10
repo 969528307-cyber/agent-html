@@ -1,0 +1,112 @@
+{
+  "type": "tool",
+  "title": "blade",
+  "summary": "Full-stack Java for coding agents: Postgres, login, typed React pages, durable jobs and MCP in one project.",
+  "sourceUrl": "https://github.com/bladejava/blade",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "bladejava",
+    "repo": "blade",
+    "fullName": "bladejava/blade",
+    "stars": 5865,
+    "license": "Apache-2.0",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "coding-agents",
+      "durable-execution",
+      "full-stack",
+      "java",
+      "java-framework",
+      "mcp",
+      "postgresql",
+      "react",
+      "typescript",
+      "web-framework"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-10T07:01:50Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-10",
+  "lastChecked": "2026-12-10",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Full-stack Java for coding agents: Postgres, login, typed React pages, durable jobs and MCP in one project.",
+    "Topics: ai-agents, claude-code, coding-agents, durable-execution, full-stack",
+    "GitHub stars: 5865",
+    "Last pushed: 2026-12-10"
+  ],
+  "id": "candidate-tool-github-bladejava-blade",
+  "canonicalKey": "tool:github:bladejava/blade",
+  "firstDiscoveredAt": "2026-12-10",
+  "lastSeenAt": "2026-12-10",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-10-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-10"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "blade is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Full-stack Java for coding agents: Postgres, login, typed React pages, durable jobs and MCP in one project.",
+      "Topics: ai-agents, claude-code, coding-agents, durable-execution, full-stack",
+      "GitHub stars: 5865"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-10",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "blade",
+  "publishedAt": "2026-12-10"
+}
