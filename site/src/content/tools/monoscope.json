@@ -1,0 +1,69 @@
+{
+  "id": "monoscope",
+  "name": "monoscope",
+  "type": "workflow",
+  "status": "published",
+  "summary": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
+  "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
+  "category": [
+    "mcp"
+  ],
+  "compatibleAgents": [],
+  "officialLinks": [
+    {
+      "label": "Official source",
+      "url": "https://github.com/monoscope-tech/monoscope",
+      "kind": "source"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/monoscope-tech/monoscope",
+      "kind": "github"
+    },
+    {
+      "label": "Docs / README",
+      "url": "https://github.com/monoscope-tech/monoscope#readme",
+      "kind": "docs"
+    },
+    {
+      "label": "Quick start",
+      "url": "https://github.com/monoscope-tech/monoscope#readme",
+      "kind": "quickstart"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/monoscope-tech/monoscope/releases",
+      "kind": "releases"
+    }
+  ],
+  "installSummary": "Use the official project links for current install and setup instructions. Generated pages do not mirror commands automatically.",
+  "installSteps": [],
+  "highlights": [
+    "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
+    "Topics: ai-sre, apm, datadog-alternative, distributed-tracing, haskell",
+    "GitHub stars: 2196",
+    "Last pushed: 2026-12-11"
+  ],
+  "configuration": [],
+  "verificationSteps": [],
+  "securityNotes": [
+    "Generated from source metadata; confirm operational details in the official project before adopting it.",
+    "Review the upstream license, maintenance activity, and issue history before using it in production."
+  ],
+  "maintenanceNotes": [
+    "Source repository last pushed at 2026-12-11T09:46:23Z."
+  ],
+  "requirements": [],
+  "sourceUrl": "https://github.com/monoscope-tech/monoscope",
+  "repoUrl": "https://github.com/monoscope-tech/monoscope",
+  "license": "AGPL-3.0",
+  "stars": 2196,
+  "lastUpdated": "2026-12-11T09:46:23Z",
+  "lastChecked": "2026-12-11",
+  "publishedAt": "2026-12-11",
+  "featured": false,
+  "trendingScore": 0,
+  "relatedLearn": [],
+  "relatedSignals": [],
+  "relatedTools": []
+}

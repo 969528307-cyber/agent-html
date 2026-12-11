@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "hcom",
+  "summary": "Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi",
+  "sourceUrl": "https://github.com/aannoo/hcom",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "aannoo",
+    "repo": "hcom",
+    "fullName": "aannoo/hcom",
+    "stars": 702,
+    "license": "MIT",
+    "topics": [
+      "agent",
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "ai-tools",
+      "antigravity",
+      "automation",
+      "claude",
+      "claude-code",
+      "claude-code-hooks",
+      "cli",
+      "codex",
+      "communication",
+      "cursor-ai",
+      "developer-tools",
+      "multi-agent",
+      "opencode",
+      "orchestration",
+      "pi-coding-agent",
+      "terminal"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-11-28T22:30:50Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-11",
+  "lastChecked": "2026-12-11",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi",
+    "Topics: agent, agent-skills, ai, ai-agents, ai-tools",
+    "GitHub stars: 702",
+    "Last pushed: 2026-11-28"
+  ],
+  "id": "candidate-tool-github-aannoo-hcom",
+  "canonicalKey": "tool:github:aannoo/hcom",
+  "firstDiscoveredAt": "2026-12-11",
+  "lastSeenAt": "2026-12-11",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-11-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-11"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "hcom is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi",
+      "Topics: agent, agent-skills, ai, ai-agents, ai-tools",
+      "GitHub stars: 702"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-11",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "hcom",
+  "publishedAt": "2026-12-11"
+}

@@ -1,0 +1,107 @@
+{
+  "type": "tool",
+  "title": "deskduet",
+  "summary": "A desktop for humans and AI, in harmony. Ubuntu and Debian desktops in the browser, with an agent API and MCP for AI agents.",
+  "sourceUrl": "https://github.com/fcwu/deskduet",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "fcwu",
+    "repo": "deskduet",
+    "fullName": "fcwu/deskduet",
+    "stars": 4217,
+    "license": "Apache-2.0",
+    "topics": [
+      "ai-agent",
+      "computer-use",
+      "docker-image",
+      "mcp",
+      "ubuntu-desktop",
+      "vnc",
+      "webrtc"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-11T02:54:19Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-11",
+  "lastChecked": "2026-12-11",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "A desktop for humans and AI, in harmony. Ubuntu and Debian desktops in the browser, with an agent API and MCP for AI agents.",
+    "Topics: ai-agent, computer-use, docker-image, mcp, ubuntu-desktop",
+    "GitHub stars: 4217",
+    "Last pushed: 2026-12-11"
+  ],
+  "id": "candidate-tool-github-fcwu-deskduet",
+  "canonicalKey": "tool:github:fcwu/deskduet",
+  "firstDiscoveredAt": "2026-12-11",
+  "lastSeenAt": "2026-12-11",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-11-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-11"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "deskduet is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "A desktop for humans and AI, in harmony. Ubuntu and Debian desktops in the browser, with an agent API and MCP for AI agents.",
+      "Topics: ai-agent, computer-use, docker-image, mcp, ubuntu-desktop",
+      "GitHub stars: 4217"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-11",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "deskduet",
+  "publishedAt": "2026-12-11"
+}

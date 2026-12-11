@@ -1,0 +1,108 @@
+{
+  "type": "tool",
+  "title": "yichen-skills",
+  "summary": "Practical Agent Skills suite for Claude Code, Codex, and Antigravity: web research, X & WeChat workflows, local data vaults, ASR, and 3D production.",
+  "sourceUrl": "https://github.com/mcncarl/yichen-skills",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "mcncarl",
+    "repo": "yichen-skills",
+    "fullName": "mcncarl/yichen-skills",
+    "stars": 5523,
+    "license": "NOASSERTION",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "antigravity",
+      "automation",
+      "claude-code",
+      "codex",
+      "creator-tools",
+      "mcp"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-07T16:21:15Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-11",
+  "lastChecked": "2026-12-11",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Practical Agent Skills suite for Claude Code, Codex, and Antigravity: web research, X & WeChat workflows, local data vaults, ASR, and 3D production.",
+    "Topics: agent-skills, ai-agents, antigravity, automation, claude-code",
+    "GitHub stars: 5523",
+    "Last pushed: 2026-12-07"
+  ],
+  "id": "candidate-tool-github-mcncarl-yichen-skills",
+  "canonicalKey": "tool:github:mcncarl/yichen-skills",
+  "firstDiscoveredAt": "2026-12-11",
+  "lastSeenAt": "2026-12-11",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-11-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-11"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "yichen-skills is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Practical Agent Skills suite for Claude Code, Codex, and Antigravity: web research, X & WeChat workflows, local data vaults, ASR, and 3D production.",
+      "Topics: agent-skills, ai-agents, antigravity, automation, claude-code",
+      "GitHub stars: 5523"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-11",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "yichen-skills",
+  "publishedAt": "2026-12-11"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "kwatch",
+  "name": "kwatch",
+  "type": "workflow",
+  "status": "published",
+  "summary": "kwatch runs inside your Kubernetes cluster, traces every failure to its root cause, and sends one message: what broke, why, who changed it and what to do next.",
+  "description": "kwatch runs inside your Kubernetes cluster, traces every failure to its root cause, and sends one message: what broke, why, who changed it and what to do next.",
+  "category": [
+    "mcp"
+  ],
+  "compatibleAgents": [],
+  "officialLinks": [
+    {
+      "label": "Official source",
+      "url": "https://github.com/abahmed/kwatch",
+      "kind": "source"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/abahmed/kwatch",
+      "kind": "github"
+    },
+    {
+      "label": "Docs / README",
+      "url": "https://github.com/abahmed/kwatch#readme",
+      "kind": "docs"
+    },
+    {
+      "label": "Quick start",
+      "url": "https://github.com/abahmed/kwatch#readme",
+      "kind": "quickstart"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/abahmed/kwatch/releases",
+      "kind": "releases"
+    }
+  ],
+  "installSummary": "Use the official project links for current install and setup instructions. Generated pages do not mirror commands automatically.",
+  "installSteps": [],
+  "highlights": [
+    "kwatch runs inside your Kubernetes cluster, traces every failure to its root cause, and sends one message: what broke, why, who changed it and what to do next.",
+    "Topics: alerting, cloud-native, crashloopbackoff, devops, discord",
+    "GitHub stars: 1027",
+    "Last pushed: 2026-12-10"
+  ],
+  "configuration": [],
+  "verificationSteps": [],
+  "securityNotes": [
+    "Generated from source metadata; confirm operational details in the official project before adopting it.",
+    "Review the upstream license, maintenance activity, and issue history before using it in production."
+  ],
+  "maintenanceNotes": [
+    "Source repository last pushed at 2026-12-10T23:52:37Z."
+  ],
+  "requirements": [],
+  "sourceUrl": "https://github.com/abahmed/kwatch",
+  "repoUrl": "https://github.com/abahmed/kwatch",
+  "license": "NOASSERTION",
+  "stars": 1027,
+  "lastUpdated": "2026-12-10T23:52:37Z",
+  "lastChecked": "2026-12-11",
+  "publishedAt": "2026-12-11",
+  "featured": false,
+  "trendingScore": 0,
+  "relatedLearn": [],
+  "relatedSignals": [],
+  "relatedTools": []
+}
