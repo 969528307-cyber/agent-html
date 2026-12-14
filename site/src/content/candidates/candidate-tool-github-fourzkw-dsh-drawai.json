@@ -1,0 +1,115 @@
+{
+  "type": "tool",
+  "title": "dsh-drawai",
+  "summary": "🎨 DeepSeek Harness 的 AI 原生视觉创作工作台。与 AI 在同一份可编辑工程中绘图、制作 MG 动画、剪辑视频，支持 SVG、PNG、MP4 和剪映草稿导出。",
+  "sourceUrl": "https://github.com/fourzkw/dsh-drawai",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-app"
+  ],
+  "githubMetadata": {
+    "owner": "fourzkw",
+    "repo": "dsh-drawai",
+    "fullName": "fourzkw/dsh-drawai",
+    "stars": 1076,
+    "license": "NOASSERTION",
+    "topics": [
+      "ai-agent",
+      "ai-drawing",
+      "ai-video",
+      "animation",
+      "canvas",
+      "deepseek",
+      "deepseek-harness",
+      "diagram",
+      "drawio",
+      "dsh",
+      "dsh-plugin",
+      "motion-graphics",
+      "remotion",
+      "svg",
+      "video-editor"
+    ],
+    "defaultBranch": "master",
+    "lastPushedAt": "2026-12-13T16:45:33Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-14",
+  "lastChecked": "2026-12-14",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "🎨 DeepSeek Harness 的 AI 原生视觉创作工作台。与 AI 在同一份可编辑工程中绘图、制作 MG 动画、剪辑视频，支持 SVG、PNG、MP4 和剪映草稿导出。",
+    "Topics: ai-agent, ai-drawing, ai-video, animation, canvas",
+    "GitHub stars: 1076",
+    "Last pushed: 2026-12-13"
+  ],
+  "id": "candidate-tool-github-fourzkw-dsh-drawai",
+  "canonicalKey": "tool:github:fourzkw/dsh-drawai",
+  "firstDiscoveredAt": "2026-12-14",
+  "lastSeenAt": "2026-12-14",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-14-agent-app",
+      "module": "agent-app",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-14"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "dsh-drawai is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-app.",
+      "🎨 DeepSeek Harness 的 AI 原生视觉创作工作台。与 AI 在同一份可编辑工程中绘图、制作 MG 动画、剪辑视频，支持 SVG、PNG、MP4 和剪映草稿导出。",
+      "Topics: ai-agent, ai-drawing, ai-video, animation, canvas",
+      "GitHub stars: 1076"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-14",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "dsh-drawai",
+  "publishedAt": "2026-12-14"
+}

@@ -1,0 +1,113 @@
+{
+  "type": "tool",
+  "title": "xiaobai-kanban",
+  "summary": "中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。 / Chinese beginner guide to coding agents, CLI setup, and Git workflows.",
+  "sourceUrl": "https://github.com/supercli-site/xiaobai-kanban",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "cli"
+  ],
+  "githubMetadata": {
+    "owner": "supercli-site",
+    "repo": "xiaobai-kanban",
+    "fullName": "supercli-site/xiaobai-kanban",
+    "stars": 709,
+    "license": "MIT",
+    "topics": [
+      "agent-guide",
+      "ai-agent",
+      "ai-coding",
+      "beginner-friendly",
+      "chinese",
+      "cli",
+      "coding-agent",
+      "command-line",
+      "documentation",
+      "git",
+      "git-workflow",
+      "requirements",
+      "tutorial"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-11T16:03:27Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-14",
+  "lastChecked": "2026-12-14",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。 / Chinese beginner guide to coding agents, CLI setup, and Git workflows.",
+    "Topics: agent-guide, ai-agent, ai-coding, beginner-friendly, chinese",
+    "GitHub stars: 709",
+    "Last pushed: 2026-12-11"
+  ],
+  "id": "candidate-tool-github-supercli-site-xiaobai-kanban",
+  "canonicalKey": "tool:github:supercli-site/xiaobai-kanban",
+  "firstDiscoveredAt": "2026-12-14",
+  "lastSeenAt": "2026-12-14",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-14-cli",
+      "module": "cli",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-14"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "xiaobai-kanban is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to cli.",
+      "中文 AI 编程助手入门教程：认识 Agent、表达需求、安装 CLI 与学习 Git 工作流。 / Chinese beginner guide to coding agents, CLI setup, and Git workflows.",
+      "Topics: agent-guide, ai-agent, ai-coding, beginner-friendly, chinese",
+      "GitHub stars: 709"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-14",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "xiaobai-kanban",
+  "publishedAt": "2026-12-14"
+}

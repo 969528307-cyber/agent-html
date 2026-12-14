@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "Nomi",
+  "summary": "Local-first AI filmmaking & infinite-canvas studio for macOS & Windows — script, storyboard, Seedance/Kling/Nano Banana/MAGI-2/HappyWan generation, timeline & MCP.",
+  "sourceUrl": "https://github.com/aqm857886159/Nomi",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-app"
+  ],
+  "githubMetadata": {
+    "owner": "aqm857886159",
+    "repo": "Nomi",
+    "fullName": "aqm857886159/Nomi",
+    "stars": 701,
+    "license": "AGPL-3.0",
+    "topics": [
+      "ai-agent",
+      "ai-video",
+      "byok",
+      "creative-tools",
+      "desktop-app",
+      "electron",
+      "filmmaking",
+      "generative-ai",
+      "image-generation",
+      "infinite-canvas",
+      "kling",
+      "local-first",
+      "mcp",
+      "multimodal",
+      "nano-banana",
+      "open-source",
+      "prompt-engineering",
+      "seedance",
+      "storyboard",
+      "video-generation"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-14T08:11:18Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-14",
+  "lastChecked": "2026-12-14",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Local-first AI filmmaking & infinite-canvas studio for macOS & Windows — script, storyboard, Seedance/Kling/Nano Banana/MAGI-2/HappyWan generation, timeline & MCP.",
+    "Topics: ai-agent, ai-video, byok, creative-tools, desktop-app",
+    "GitHub stars: 701",
+    "Last pushed: 2026-12-14"
+  ],
+  "id": "candidate-tool-github-aqm857886159-nomi",
+  "canonicalKey": "tool:github:aqm857886159/nomi",
+  "firstDiscoveredAt": "2026-12-14",
+  "lastSeenAt": "2026-12-14",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-14-agent-app",
+      "module": "agent-app",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-14"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "Nomi is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-app.",
+      "Local-first AI filmmaking & infinite-canvas studio for macOS & Windows — script, storyboard, Seedance/Kling/Nano Banana/MAGI-2/HappyWan generation, timeline & MCP.",
+      "Topics: ai-agent, ai-video, byok, creative-tools, desktop-app",
+      "GitHub stars: 701"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-14",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "nomi",
+  "publishedAt": "2026-12-14"
+}

@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "lumreels",
+  "summary": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.",
+  "sourceUrl": "https://github.com/lumtekvn/lumreels",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "lumtekvn",
+    "repo": "lumreels",
+    "fullName": "lumtekvn/lumreels",
+    "stars": 795,
+    "license": "MIT",
+    "topics": [
+      "ai-agents",
+      "ai-video",
+      "claude",
+      "claude-code",
+      "faceless-video",
+      "hyperframes",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "ollama",
+      "reels",
+      "short-video",
+      "text-to-speech",
+      "text-to-video",
+      "tiktok",
+      "video-editor",
+      "video-generation",
+      "vietnamese",
+      "webgl",
+      "youtube-shorts"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-13T14:50:13Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-14",
+  "lastChecked": "2026-12-14",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, C",
+    "Topics: ai-agents, ai-video, claude, claude-code, faceless-video",
+    "GitHub stars: 795",
+    "Last pushed: 2026-12-13"
+  ],
+  "id": "candidate-tool-github-lumtekvn-lumreels",
+  "canonicalKey": "tool:github:lumtekvn/lumreels",
+  "firstDiscoveredAt": "2026-12-14",
+  "lastSeenAt": "2026-12-14",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-14-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-14"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "lumreels is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, C",
+      "Topics: ai-agents, ai-video, claude, claude-code, faceless-video",
+      "GitHub stars: 795"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-14",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "lumreels",
+  "publishedAt": "2026-12-14"
+}

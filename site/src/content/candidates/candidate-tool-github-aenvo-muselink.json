@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "MuseLink",
+  "summary": "MuseLink securely connects Muse to Windows, Linux & macOS via Muse's official custom connector — no Muse account credentials. Per-Muse tokens, folder-scoped access, sandboxed commands, remote approval. UI & docs in 简体中文 · English · 日本語 · 한국어.",
+  "sourceUrl": "https://github.com/Aenvo/MuseLink",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-framework"
+  ],
+  "githubMetadata": {
+    "owner": "Aenvo",
+    "repo": "MuseLink",
+    "fullName": "Aenvo/MuseLink",
+    "stars": 723,
+    "license": "MIT",
+    "topics": [
+      "access-control",
+      "cloudflare-tunnel",
+      "command-execution",
+      "desktop-app",
+      "file-access",
+      "file-search",
+      "linux",
+      "macos",
+      "multi-agent",
+      "multi-device",
+      "muse",
+      "remote-access",
+      "remote-approval",
+      "rust",
+      "sandbox",
+      "security",
+      "self-hosted",
+      "tailscale",
+      "tauri",
+      "windows"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-14T00:12:26Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-14",
+  "lastChecked": "2026-12-14",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "MuseLink securely connects Muse to Windows, Linux & macOS via Muse's official custom connector — no Muse account credentials. Per-Muse tokens, folder-scoped access, sandboxed commands, remote approval",
+    "Topics: access-control, cloudflare-tunnel, command-execution, desktop-app, file-access",
+    "GitHub stars: 723",
+    "Last pushed: 2026-12-14"
+  ],
+  "id": "candidate-tool-github-aenvo-muselink",
+  "canonicalKey": "tool:github:aenvo/muselink",
+  "firstDiscoveredAt": "2026-12-14",
+  "lastSeenAt": "2026-12-14",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-14-agent-framework",
+      "module": "agent-framework",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-14"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "MuseLink is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-framework.",
+      "MuseLink securely connects Muse to Windows, Linux & macOS via Muse's official custom connector — no Muse account credentials. Per-Muse tokens, folder-scoped access, sandboxed commands, remote approval",
+      "Topics: access-control, cloudflare-tunnel, command-execution, desktop-app, file-access",
+      "GitHub stars: 723"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-14",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "muselink",
+  "publishedAt": "2026-12-14"
+}
