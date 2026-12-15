@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "openknowledge",
+  "summary": "Beautiful, AI-native markdown IDE and LLM wiki",
+  "sourceUrl": "https://github.com/inkeep/openknowledge",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "inkeep",
+    "repo": "openknowledge",
+    "fullName": "inkeep/openknowledge",
+    "stars": 5005,
+    "license": "GPL-3.0",
+    "topics": [
+      "2nd-brain",
+      "agent-skills",
+      "claude",
+      "codex",
+      "company-brain",
+      "docs",
+      "knowledge-",
+      "knowledge-base",
+      "knowledge-management",
+      "llm",
+      "llm-wiki",
+      "llm-wiki-karpathy",
+      "markdown",
+      "markdown-editor",
+      "md",
+      "mdx",
+      "notes",
+      "pkm",
+      "second-brain",
+      "skills"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-15T13:48:06Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-15",
+  "lastChecked": "2026-12-15",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Beautiful, AI-native markdown IDE and LLM wiki",
+    "Topics: 2nd-brain, agent-skills, claude, codex, company-brain",
+    "GitHub stars: 5005",
+    "Last pushed: 2026-12-15"
+  ],
+  "id": "candidate-tool-github-inkeep-openknowledge",
+  "canonicalKey": "tool:github:inkeep/openknowledge",
+  "firstDiscoveredAt": "2026-12-15",
+  "lastSeenAt": "2026-12-15",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-15-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-15"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "openknowledge is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "Beautiful, AI-native markdown IDE and LLM wiki",
+      "Topics: 2nd-brain, agent-skills, claude, codex, company-brain",
+      "GitHub stars: 5005"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-15",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "openknowledge",
+  "publishedAt": "2026-12-15"
+}

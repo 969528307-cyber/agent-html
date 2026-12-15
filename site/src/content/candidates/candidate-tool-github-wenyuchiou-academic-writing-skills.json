@@ -1,0 +1,114 @@
+{
+  "type": "tool",
+  "title": "academic-writing-skills",
+  "summary": "Evidence-locked academic writing & peer-review skills (EN/繁中/简中) — one-command .docx/.tex manuscript doctor & safe Word Track Changes write-back. Works in Claude Code, Codex, Cursor, OpenClaw, Meta Muse, Factory Droid & Web Chat.",
+  "sourceUrl": "https://github.com/WenyuChiou/academic-writing-skills",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "WenyuChiou",
+    "repo": "academic-writing-skills",
+    "fullName": "WenyuChiou/academic-writing-skills",
+    "stars": 706,
+    "license": "MIT",
+    "topics": [
+      "academic-writing",
+      "agent-skills",
+      "antigravity",
+      "claude-code",
+      "codex",
+      "cursor",
+      "docx",
+      "factory-droid",
+      "latex",
+      "meta-muse",
+      "openclaw",
+      "peer-review",
+      "research-tools",
+      "scientific-writing"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-06T14:25:48Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-15",
+  "lastChecked": "2026-12-15",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Evidence-locked academic writing & peer-review skills (EN/繁中/简中) — one-command .docx/.tex manuscript doctor & safe Word Track Changes write-back. Works in Claude Code, Codex, Cursor, OpenClaw, Meta Mu",
+    "Topics: academic-writing, agent-skills, antigravity, claude-code, codex",
+    "GitHub stars: 706",
+    "Last pushed: 2026-12-06"
+  ],
+  "id": "candidate-tool-github-wenyuchiou-academic-writing-skills",
+  "canonicalKey": "tool:github:wenyuchiou/academic-writing-skills",
+  "firstDiscoveredAt": "2026-12-15",
+  "lastSeenAt": "2026-12-15",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-15-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-15"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "academic-writing-skills is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "Evidence-locked academic writing & peer-review skills (EN/繁中/简中) — one-command .docx/.tex manuscript doctor & safe Word Track Changes write-back. Works in Claude Code, Codex, Cursor, OpenClaw, Meta Mu",
+      "Topics: academic-writing, agent-skills, antigravity, claude-code, codex",
+      "GitHub stars: 706"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-15",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "academic-writing-skills",
+  "publishedAt": "2026-12-15"
+}
