@@ -1,0 +1,107 @@
+{
+  "type": "tool",
+  "title": "caldrin-search-oss",
+  "summary": "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+  "sourceUrl": "https://github.com/ankurmans/caldrin-search-oss",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "ankurmans",
+    "repo": "caldrin-search-oss",
+    "fullName": "ankurmans/caldrin-search-oss",
+    "stars": 859,
+    "license": "AGPL-3.0",
+    "topics": [
+      "aeo",
+      "ai-visibility",
+      "cloudflare-workers",
+      "mcp",
+      "rank-tracking",
+      "self-hosted",
+      "seo"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-03T16:33:08Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-17",
+  "lastChecked": "2026-12-17",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+    "Topics: aeo, ai-visibility, cloudflare-workers, mcp, rank-tracking",
+    "GitHub stars: 859",
+    "Last pushed: 2026-12-03"
+  ],
+  "id": "candidate-tool-github-ankurmans-caldrin-search-oss",
+  "canonicalKey": "tool:github:ankurmans/caldrin-search-oss",
+  "firstDiscoveredAt": "2026-12-17",
+  "lastSeenAt": "2026-12-17",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-17-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-17"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "caldrin-search-oss is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider keys.",
+      "Topics: aeo, ai-visibility, cloudflare-workers, mcp, rank-tracking",
+      "GitHub stars: 859"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-17",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "caldrin-search-oss",
+  "publishedAt": "2026-12-17"
+}

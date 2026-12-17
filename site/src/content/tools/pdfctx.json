@@ -1,0 +1,69 @@
+{
+  "id": "pdfctx",
+  "name": "pdfctx",
+  "type": "workflow",
+  "status": "published",
+  "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+  "description": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+  "category": [
+    "mcp"
+  ],
+  "compatibleAgents": [],
+  "officialLinks": [
+    {
+      "label": "Official source",
+      "url": "https://github.com/StanislavV01/pdfctx",
+      "kind": "source"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/StanislavV01/pdfctx",
+      "kind": "github"
+    },
+    {
+      "label": "Docs / README",
+      "url": "https://github.com/StanislavV01/pdfctx#readme",
+      "kind": "docs"
+    },
+    {
+      "label": "Quick start",
+      "url": "https://github.com/StanislavV01/pdfctx#readme",
+      "kind": "quickstart"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/StanislavV01/pdfctx/releases",
+      "kind": "releases"
+    }
+  ],
+  "installSummary": "Use the official project links for current install and setup instructions. Generated pages do not mirror commands automatically.",
+  "installSteps": [],
+  "highlights": [
+    "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+    "Topics: agents, ai-agents, claude, document-retrieval, fastapi",
+    "GitHub stars: 729",
+    "Last pushed: 2026-12-14"
+  ],
+  "configuration": [],
+  "verificationSteps": [],
+  "securityNotes": [
+    "Generated from source metadata; confirm operational details in the official project before adopting it.",
+    "Review the upstream license, maintenance activity, and issue history before using it in production."
+  ],
+  "maintenanceNotes": [
+    "Source repository last pushed at 2026-12-14T21:33:37Z."
+  ],
+  "requirements": [],
+  "sourceUrl": "https://github.com/StanislavV01/pdfctx",
+  "repoUrl": "https://github.com/StanislavV01/pdfctx",
+  "license": "MIT",
+  "stars": 729,
+  "lastUpdated": "2026-12-14T21:33:37Z",
+  "lastChecked": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "featured": false,
+  "trendingScore": 0,
+  "relatedLearn": [],
+  "relatedSignals": [],
+  "relatedTools": []
+}

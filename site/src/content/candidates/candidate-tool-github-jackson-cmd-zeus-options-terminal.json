@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "zeus-options-terminal",
+  "summary": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, options backtests to 2005 with daily EOD data, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpac",
+  "sourceUrl": "https://github.com/jackson-cmd/zeus-options-terminal",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "jackson-cmd",
+    "repo": "zeus-options-terminal",
+    "fullName": "jackson-cmd/zeus-options-terminal",
+    "stars": 711,
+    "license": "NOASSERTION",
+    "topics": [
+      "alpaca",
+      "benzinga",
+      "fastapi",
+      "financial-news",
+      "finviz",
+      "greeks",
+      "implied-volatility",
+      "mcp-server",
+      "options",
+      "options-trading",
+      "paper-trading",
+      "portfolio-tracker",
+      "python",
+      "risk-management",
+      "self-hosted",
+      "stock-screener",
+      "tastytrade",
+      "trading",
+      "trading-journal",
+      "trading-terminal"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-17T05:13:04Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-17",
+  "lastChecked": "2026-12-17",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, options backtests to 2005 with daily EOD data, stock screener, bilingual news (Finv",
+    "Topics: alpaca, benzinga, fastapi, financial-news, finviz",
+    "GitHub stars: 711",
+    "Last pushed: 2026-12-17"
+  ],
+  "id": "candidate-tool-github-jackson-cmd-zeus-options-terminal",
+  "canonicalKey": "tool:github:jackson-cmd/zeus-options-terminal",
+  "firstDiscoveredAt": "2026-12-17",
+  "lastSeenAt": "2026-12-17",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-17-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-17"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "zeus-options-terminal is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, options backtests to 2005 with daily EOD data, stock screener, bilingual news (Finv",
+      "Topics: alpaca, benzinga, fastapi, financial-news, finviz",
+      "GitHub stars: 711"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-17",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "zeus-options-terminal",
+  "publishedAt": "2026-12-17"
+}
