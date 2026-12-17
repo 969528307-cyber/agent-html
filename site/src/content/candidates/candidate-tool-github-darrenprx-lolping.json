@@ -1,0 +1,118 @@
+{
+  "type": "tool",
+  "title": "lolPing",
+  "summary": "League of Legends pings and emotes for your whole desktop, on Windows, macOS and Linux. Ping with friends in rooms, or ping anything for an AI model or coding agent to answer.",
+  "sourceUrl": "https://github.com/darrenprx/lolPing",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "darrenprx",
+    "repo": "lolPing",
+    "fullName": "darrenprx/lolPing",
+    "stars": 1989,
+    "license": "NOASSERTION",
+    "topics": [
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cpp",
+      "desktop-overlay",
+      "electron",
+      "emotes",
+      "fluent-ui",
+      "league-of-legends",
+      "linux",
+      "macos",
+      "mcp",
+      "nostr",
+      "ping-wheel",
+      "react",
+      "typescript",
+      "wayland",
+      "windows"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-16T23:04:03Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-17",
+  "lastChecked": "2026-12-17",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "League of Legends pings and emotes for your whole desktop, on Windows, macOS and Linux. Ping with friends in rooms, or ping anything for an AI model or coding agent to answer.",
+    "Topics: ai-agents, claude-code, codex, cpp, desktop-overlay",
+    "GitHub stars: 1989",
+    "Last pushed: 2026-12-16"
+  ],
+  "id": "candidate-tool-github-darrenprx-lolping",
+  "canonicalKey": "tool:github:darrenprx/lolping",
+  "firstDiscoveredAt": "2026-12-17",
+  "lastSeenAt": "2026-12-17",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-17-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-17"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "lolPing is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "League of Legends pings and emotes for your whole desktop, on Windows, macOS and Linux. Ping with friends in rooms, or ping anything for an AI model or coding agent to answer.",
+      "Topics: ai-agents, claude-code, codex, cpp, desktop-overlay",
+      "GitHub stars: 1989"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-17",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "lolping",
+  "publishedAt": "2026-12-17"
+}

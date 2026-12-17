@@ -1,0 +1,111 @@
+{
+  "type": "tool",
+  "title": "echo-agent",
+  "summary": "面向长期运行与桌面协作的开源 AI Agent，提供常驻 Runtime、桌面 Agent、长期记忆与持续学习能力，可用于个人助理、自动化任务与本地工作流。",
+  "sourceUrl": "https://github.com/fuyuxiang/echo-agent",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "fuyuxiang",
+    "repo": "echo-agent",
+    "fullName": "fuyuxiang/echo-agent",
+    "stars": 973,
+    "license": "AGPL-3.0",
+    "topics": [
+      "agent",
+      "agent-memory",
+      "automation",
+      "desktop-app",
+      "local-first",
+      "mcp",
+      "memory",
+      "personal-assistant",
+      "python",
+      "rust",
+      "self-improving-agent"
+    ],
+    "defaultBranch": "master",
+    "lastPushedAt": "2026-12-16T18:54:16Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-17",
+  "lastChecked": "2026-12-17",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "面向长期运行与桌面协作的开源 AI Agent，提供常驻 Runtime、桌面 Agent、长期记忆与持续学习能力，可用于个人助理、自动化任务与本地工作流。",
+    "Topics: agent, agent-memory, automation, desktop-app, local-first",
+    "GitHub stars: 973",
+    "Last pushed: 2026-12-16"
+  ],
+  "id": "candidate-tool-github-fuyuxiang-echo-agent",
+  "canonicalKey": "tool:github:fuyuxiang/echo-agent",
+  "firstDiscoveredAt": "2026-12-17",
+  "lastSeenAt": "2026-12-17",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-17-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-17"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "echo-agent is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "面向长期运行与桌面协作的开源 AI Agent，提供常驻 Runtime、桌面 Agent、长期记忆与持续学习能力，可用于个人助理、自动化任务与本地工作流。",
+      "Topics: agent, agent-memory, automation, desktop-app, local-first",
+      "GitHub stars: 973"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-17",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "echo-agent",
+  "publishedAt": "2026-12-17"
+}

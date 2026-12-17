@@ -1,0 +1,69 @@
+{
+  "id": "supergateway",
+  "name": "supergateway",
+  "type": "workflow",
+  "status": "published",
+  "summary": "MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE or WebSockets, and use remote MCP servers from stdio clients like Claude Desktop. Turn any MCP command into a URL, or any MCP URL into a command. API keys, OAuth, several servers behind one URL.",
+  "description": "MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE or WebSockets, and use remote MCP servers from stdio clients like Claude Desktop. Turn any MCP command into a URL, or any MCP URL into a command. API keys, OAuth, several servers behind one URL.",
+  "category": [
+    "mcp"
+  ],
+  "compatibleAgents": [],
+  "officialLinks": [
+    {
+      "label": "Official source",
+      "url": "https://github.com/supercorp-ai/supergateway",
+      "kind": "source"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/supercorp-ai/supergateway",
+      "kind": "github"
+    },
+    {
+      "label": "Docs / README",
+      "url": "https://github.com/supercorp-ai/supergateway#readme",
+      "kind": "docs"
+    },
+    {
+      "label": "Quick start",
+      "url": "https://github.com/supercorp-ai/supergateway#readme",
+      "kind": "quickstart"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/supercorp-ai/supergateway/releases",
+      "kind": "releases"
+    }
+  ],
+  "installSummary": "Use the official project links for current install and setup instructions. Generated pages do not mirror commands automatically.",
+  "installSteps": [],
+  "highlights": [
+    "MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE or WebSockets, and use remote MCP servers from stdio clients like Claude Desktop. Turn any MCP command into a URL, or any",
+    "Topics: ai-gateway, docker, mcp, mcp-aggregator, mcp-bridge",
+    "GitHub stars: 3069",
+    "Last pushed: 2026-12-16"
+  ],
+  "configuration": [],
+  "verificationSteps": [],
+  "securityNotes": [
+    "Generated from source metadata; confirm operational details in the official project before adopting it.",
+    "Review the upstream license, maintenance activity, and issue history before using it in production."
+  ],
+  "maintenanceNotes": [
+    "Source repository last pushed at 2026-12-16T22:27:47Z."
+  ],
+  "requirements": [],
+  "sourceUrl": "https://github.com/supercorp-ai/supergateway",
+  "repoUrl": "https://github.com/supercorp-ai/supergateway",
+  "license": "MIT",
+  "stars": 3069,
+  "lastUpdated": "2026-12-16T22:27:47Z",
+  "lastChecked": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "featured": false,
+  "trendingScore": 0,
+  "relatedLearn": [],
+  "relatedSignals": [],
+  "relatedTools": []
+}
