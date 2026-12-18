@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "unslop-godot",
+  "summary": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
+  "sourceUrl": "https://github.com/DeadInternetStudios/unslop-godot",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "DeadInternetStudios",
+    "repo": "unslop-godot",
+    "fullName": "DeadInternetStudios/unslop-godot",
+    "stars": 1340,
+    "license": "MIT",
+    "topics": [
+      "agent-skills",
+      "ai-agent-skills",
+      "ai-code-review",
+      "claude-code-skill",
+      "code-review",
+      "codex-skill",
+      "cursor-ai",
+      "debugging",
+      "game-testing",
+      "gamedev",
+      "gamedev-tools",
+      "gdscript",
+      "github-actions",
+      "godot",
+      "godot-4",
+      "godot-engine",
+      "godot4",
+      "linter",
+      "mcp-server",
+      "static-analysis"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-16T21:47:00Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-18",
+  "lastChecked": "2026-12-18",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
+    "Topics: agent-skills, ai-agent-skills, ai-code-review, claude-code-skill, code-review",
+    "GitHub stars: 1340",
+    "Last pushed: 2026-12-16"
+  ],
+  "id": "candidate-tool-github-deadinternetstudios-unslop-godot",
+  "canonicalKey": "tool:github:deadinternetstudios/unslop-godot",
+  "firstDiscoveredAt": "2026-12-18",
+  "lastSeenAt": "2026-12-18",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-18-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-18"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "unslop-godot is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
+      "Topics: agent-skills, ai-agent-skills, ai-code-review, claude-code-skill, code-review",
+      "GitHub stars: 1340"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-18",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "unslop-godot",
+  "publishedAt": "2026-12-18"
+}

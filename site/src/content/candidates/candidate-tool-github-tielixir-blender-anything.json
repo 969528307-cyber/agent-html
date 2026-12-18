@@ -1,0 +1,106 @@
+{
+  "type": "tool",
+  "title": "blender-anything",
+  "summary": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+  "sourceUrl": "https://github.com/TiElixir/blender-anything",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "TiElixir",
+    "repo": "blender-anything",
+    "fullName": "TiElixir/blender-anything",
+    "stars": 876,
+    "license": "MIT",
+    "topics": [
+      "3d-reconstruction",
+      "agent-skills",
+      "blender",
+      "camera-tracking",
+      "claude-code",
+      "python"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-18T18:14:00Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-18",
+  "lastChecked": "2026-12-18",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+    "Topics: 3d-reconstruction, agent-skills, blender, camera-tracking, claude-code",
+    "GitHub stars: 876",
+    "Last pushed: 2026-12-18"
+  ],
+  "id": "candidate-tool-github-tielixir-blender-anything",
+  "canonicalKey": "tool:github:tielixir/blender-anything",
+  "firstDiscoveredAt": "2026-12-18",
+  "lastSeenAt": "2026-12-18",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-18-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-18"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "blender-anything is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "Topics: 3d-reconstruction, agent-skills, blender, camera-tracking, claude-code",
+      "GitHub stars: 876"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-18",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "blender-anything",
+  "publishedAt": "2026-12-18"
+}

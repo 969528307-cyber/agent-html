@@ -1,0 +1,69 @@
+{
+  "id": "rustunnel",
+  "name": "rustunnel",
+  "type": "workflow",
+  "status": "published",
+  "summary": "Self-hosted, secure tunnel server in Rust. Expose local HTTP/HTTPS/TCP/UDP services to the public internet via TLS-encrypted WebSocket. Open-source, pay-as-you-go managed option, MCP server for AI agents.",
+  "description": "Self-hosted, secure tunnel server in Rust. Expose local HTTP/HTTPS/TCP/UDP services to the public internet via TLS-encrypted WebSocket. Open-source, pay-as-you-go managed option, MCP server for AI agents.",
+  "category": [
+    "mcp"
+  ],
+  "compatibleAgents": [],
+  "officialLinks": [
+    {
+      "label": "Official source",
+      "url": "https://github.com/joaoh82/rustunnel",
+      "kind": "source"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/joaoh82/rustunnel",
+      "kind": "github"
+    },
+    {
+      "label": "Docs / README",
+      "url": "https://github.com/joaoh82/rustunnel#readme",
+      "kind": "docs"
+    },
+    {
+      "label": "Quick start",
+      "url": "https://github.com/joaoh82/rustunnel#readme",
+      "kind": "quickstart"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/joaoh82/rustunnel/releases",
+      "kind": "releases"
+    }
+  ],
+  "installSummary": "Use the official project links for current install and setup instructions. Generated pages do not mirror commands automatically.",
+  "installSteps": [],
+  "highlights": [
+    "Self-hosted, secure tunnel server in Rust. Expose local HTTP/HTTPS/TCP/UDP services to the public internet via TLS-encrypted WebSocket. Open-source, pay-as-you-go managed option, MCP server for AI age",
+    "Topics: api-gateway, mcp-server, ngrok-alternative, reverse-proxy, rust",
+    "GitHub stars: 700",
+    "Last pushed: 2026-12-17"
+  ],
+  "configuration": [],
+  "verificationSteps": [],
+  "securityNotes": [
+    "Generated from source metadata; confirm operational details in the official project before adopting it.",
+    "Review the upstream license, maintenance activity, and issue history before using it in production."
+  ],
+  "maintenanceNotes": [
+    "Source repository last pushed at 2026-12-17T10:32:23Z."
+  ],
+  "requirements": [],
+  "sourceUrl": "https://github.com/joaoh82/rustunnel",
+  "repoUrl": "https://github.com/joaoh82/rustunnel",
+  "license": "AGPL-3.0",
+  "stars": 700,
+  "lastUpdated": "2026-12-17T10:32:23Z",
+  "lastChecked": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "featured": false,
+  "trendingScore": 0,
+  "relatedLearn": [],
+  "relatedSignals": [],
+  "relatedTools": []
+}
