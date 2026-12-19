@@ -1,0 +1,111 @@
+{
+  "type": "tool",
+  "title": "nekodrop",
+  "summary": "One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。",
+  "sourceUrl": "https://github.com/zheznanohana/nekodrop",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "zheznanohana",
+    "repo": "nekodrop",
+    "fullName": "zheznanohana/nekodrop",
+    "stars": 4359,
+    "license": "GPL-2.0",
+    "topics": [
+      "airdrop",
+      "awdl",
+      "cpp20",
+      "file-sharing",
+      "gpui",
+      "iwlwifi",
+      "mcp",
+      "quick-share",
+      "rust",
+      "wifi",
+      "windows"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-19T14:07:56Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-19",
+  "lastChecked": "2026-12-19",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。",
+    "Topics: airdrop, awdl, cpp20, file-sharing, gpui",
+    "GitHub stars: 4359",
+    "Last pushed: 2026-12-19"
+  ],
+  "id": "candidate-tool-github-zheznanohana-nekodrop",
+  "canonicalKey": "tool:github:zheznanohana/nekodrop",
+  "firstDiscoveredAt": "2026-12-19",
+  "lastSeenAt": "2026-12-19",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-19-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-19"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "nekodrop is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "One radio, two worlds, never offline — native AirDrop on Windows over the Wi-Fi card already inside your laptop. ｜ 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。",
+      "Topics: airdrop, awdl, cpp20, file-sharing, gpui",
+      "GitHub stars: 4359"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-19",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "nekodrop",
+  "publishedAt": "2026-12-19"
+}
