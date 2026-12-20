@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "Orkas-VideoStudio",
+  "summary": "AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Motion, CapCut and Higgsfield. Also built into the Orkas desktop app.",
+  "sourceUrl": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "Orkas-AI",
+    "repo": "Orkas-VideoStudio",
+    "fullName": "Orkas-AI/Orkas-VideoStudio",
+    "stars": 705,
+    "license": "MIT",
+    "topics": [
+      "ai-agents",
+      "ai-video",
+      "ai-video-editor",
+      "capcut-alternative",
+      "claude-code",
+      "claude-code-skill",
+      "claude-motion",
+      "coding-agents",
+      "explainer-video",
+      "ffmpeg",
+      "higgsfield-alternative",
+      "hyperframes",
+      "mcp-server",
+      "motion-graphics",
+      "subtitles",
+      "text-to-video",
+      "video-automation",
+      "video-editing",
+      "video-editor",
+      "video-generation"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-13T10:19:50Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-20",
+  "lastChecked": "2026-12-20",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Mot",
+    "Topics: ai-agents, ai-video, ai-video-editor, capcut-alternative, claude-code",
+    "GitHub stars: 705",
+    "Last pushed: 2026-12-13"
+  ],
+  "id": "candidate-tool-github-orkas-ai-orkas-videostudio",
+  "canonicalKey": "tool:github:orkas-ai/orkas-videostudio",
+  "firstDiscoveredAt": "2026-12-20",
+  "lastSeenAt": "2026-12-20",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-20-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-20"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "Orkas-VideoStudio is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Mot",
+      "Topics: ai-agents, ai-video, ai-video-editor, capcut-alternative, claude-code",
+      "GitHub stars: 705"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-20",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "orkas-videostudio",
+  "publishedAt": "2026-12-20"
+}

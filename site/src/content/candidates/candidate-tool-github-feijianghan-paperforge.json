@@ -1,0 +1,118 @@
+{
+  "type": "tool",
+  "title": "PaperForge",
+  "summary": "The best research paper reading prompt & agent skill for ChatGPT, Claude, and any LLM. Distilled from 3 years of AI-assisted research to deeply understand papers, reconstruct authors' reasoning, challenge assumptions, and discover new research ideas.",
+  "sourceUrl": "https://github.com/FeijiangHan/PaperForge",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "FeijiangHan",
+    "repo": "PaperForge",
+    "fullName": "FeijiangHan/PaperForge",
+    "stars": 932,
+    "license": "",
+    "topics": [
+      "academic-research",
+      "agent-skills",
+      "ai",
+      "ai-agents",
+      "arxiv",
+      "arxiv-papers",
+      "chatgpt",
+      "claude-skills",
+      "codex-skill",
+      "llm",
+      "paper-reading",
+      "paper-summary",
+      "prompt-engineering",
+      "prompt-gallery",
+      "research",
+      "research-assistant",
+      "research-paper",
+      "scientific-research"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-20T16:01:11Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-20",
+  "lastChecked": "2026-12-20",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "The best research paper reading prompt & agent skill for ChatGPT, Claude, and any LLM. Distilled from 3 years of AI-assisted research to deeply understand papers, reconstruct authors' reasoning, chall",
+    "Topics: academic-research, agent-skills, ai, ai-agents, arxiv",
+    "GitHub stars: 932",
+    "Last pushed: 2026-12-20"
+  ],
+  "id": "candidate-tool-github-feijianghan-paperforge",
+  "canonicalKey": "tool:github:feijianghan/paperforge",
+  "firstDiscoveredAt": "2026-12-20",
+  "lastSeenAt": "2026-12-20",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-20-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-20"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "PaperForge is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "The best research paper reading prompt & agent skill for ChatGPT, Claude, and any LLM. Distilled from 3 years of AI-assisted research to deeply understand papers, reconstruct authors' reasoning, chall",
+      "Topics: academic-research, agent-skills, ai, ai-agents, arxiv",
+      "GitHub stars: 932"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-20",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "paperforge",
+  "publishedAt": "2026-12-20"
+}
