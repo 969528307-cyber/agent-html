@@ -1,0 +1,109 @@
+{
+  "type": "tool",
+  "title": "shorts-studio-skills",
+  "summary": "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.",
+  "sourceUrl": "https://github.com/fahniazz/shorts-studio-skills",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "fahniazz",
+    "repo": "shorts-studio-skills",
+    "fullName": "fahniazz/shorts-studio-skills",
+    "stars": 1041,
+    "license": "MIT",
+    "topics": [
+      "agent-skills",
+      "animation",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "gemini-cli",
+      "remotion",
+      "threejs",
+      "youtube-shorts"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-22T04:40:22Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-22",
+  "lastChecked": "2026-12-22",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.",
+    "Topics: agent-skills, animation, claude-code, claude-skills, codex",
+    "GitHub stars: 1041",
+    "Last pushed: 2026-12-22"
+  ],
+  "id": "candidate-tool-github-fahniazz-shorts-studio-skills",
+  "canonicalKey": "tool:github:fahniazz/shorts-studio-skills",
+  "firstDiscoveredAt": "2026-12-22",
+  "lastSeenAt": "2026-12-22",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-22-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-22"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "shorts-studio-skills is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.",
+      "Topics: agent-skills, animation, claude-code, claude-skills, codex",
+      "GitHub stars: 1041"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-22",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "shorts-studio-skills",
+  "publishedAt": "2026-12-22"
+}

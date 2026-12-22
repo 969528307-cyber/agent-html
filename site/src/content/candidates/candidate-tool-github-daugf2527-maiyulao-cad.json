@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "maiyulao-cad",
+  "summary": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+  "sourceUrl": "https://github.com/daugf2527/maiyulao-cad",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "daugf2527",
+    "repo": "maiyulao-cad",
+    "fullName": "daugf2527/maiyulao-cad",
+    "stars": 722,
+    "license": "AGPL-3.0",
+    "topics": [
+      "ai-agents",
+      "autocad-alternative",
+      "bom",
+      "cad",
+      "cad-automation",
+      "claude-code",
+      "codex",
+      "cursor",
+      "deepseek",
+      "drawing-review",
+      "dwg",
+      "dwg-to-pdf",
+      "dwg-viewer",
+      "dxf",
+      "floor-plan",
+      "mcp",
+      "mcp-server",
+      "quantity-takeoff",
+      "rust",
+      "text-to-cad"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-22T23:35:05Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-22",
+  "lastChecked": "2026-12-22",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win",
+    "Topics: ai-agents, autocad-alternative, bom, cad, cad-automation",
+    "GitHub stars: 722",
+    "Last pushed: 2026-12-22"
+  ],
+  "id": "candidate-tool-github-daugf2527-maiyulao-cad",
+  "canonicalKey": "tool:github:daugf2527/maiyulao-cad",
+  "firstDiscoveredAt": "2026-12-22",
+  "lastSeenAt": "2026-12-22",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-22-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-22"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "maiyulao-cad is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win",
+      "Topics: ai-agents, autocad-alternative, bom, cad, cad-automation",
+      "GitHub stars: 722"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-22",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "maiyulao-cad",
+  "publishedAt": "2026-12-22"
+}

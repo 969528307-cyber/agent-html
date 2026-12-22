@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "OpenContracts",
+  "summary": "The open-source document backend for legal AI: ingestion, annotation, permissions, citation graph and agents behind GraphQL, REST and MCP. Part of the Open Source Legal stack.",
+  "sourceUrl": "https://github.com/Open-Source-Legal/OpenContracts",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "Open-Source-Legal",
+    "repo": "OpenContracts",
+    "fullName": "Open-Source-Legal/OpenContracts",
+    "stars": 1588,
+    "license": "MIT",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "ai",
+      "ai-agents",
+      "contracts",
+      "document-intelligence",
+      "etl",
+      "etl-pipeline",
+      "knowledge-graph",
+      "legal-ai",
+      "legaltech",
+      "llm",
+      "mcp",
+      "mcp-server",
+      "open-source-legal",
+      "prompt-engineering",
+      "rag",
+      "self-hosted",
+      "unstructured-data",
+      "vector-database"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-22T23:46:54Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-22",
+  "lastChecked": "2026-12-22",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "The open-source document backend for legal AI: ingestion, annotation, permissions, citation graph and agents behind GraphQL, REST and MCP. Part of the Open Source Legal stack.",
+    "Topics: agent, agentic-ai, ai, ai-agents, contracts",
+    "GitHub stars: 1588",
+    "Last pushed: 2026-12-22"
+  ],
+  "id": "candidate-tool-github-open-source-legal-opencontracts",
+  "canonicalKey": "tool:github:open-source-legal/opencontracts",
+  "firstDiscoveredAt": "2026-12-22",
+  "lastSeenAt": "2026-12-22",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-22-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-22"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "OpenContracts is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "The open-source document backend for legal AI: ingestion, annotation, permissions, citation graph and agents behind GraphQL, REST and MCP. Part of the Open Source Legal stack.",
+      "Topics: agent, agentic-ai, ai, ai-agents, contracts",
+      "GitHub stars: 1588"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-22",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "opencontracts",
+  "publishedAt": "2026-12-22"
+}
