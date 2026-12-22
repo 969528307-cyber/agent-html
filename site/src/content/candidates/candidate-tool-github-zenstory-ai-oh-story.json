@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "oh-story",
+  "summary": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+  "sourceUrl": "https://github.com/zenstory-ai/oh-story",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "zenstory-ai",
+    "repo": "oh-story",
+    "fullName": "zenstory-ai/oh-story",
+    "stars": 9641,
+    "license": "MIT",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "ai-novel-writing",
+      "ai-writing",
+      "antigravity",
+      "chinese-novel",
+      "claude-code",
+      "claude-code-skills",
+      "claude-skills",
+      "codex",
+      "creative-writing",
+      "fiction-writing",
+      "novel-writing",
+      "openclaw",
+      "opencode",
+      "skill",
+      "web-novel",
+      "webnovel",
+      "writing-assistant",
+      "zenstory"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-21T09:08:37Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-22",
+  "lastChecked": "2026-12-22",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+    "Topics: agent-skills, ai-agent, ai-novel-writing, ai-writing, antigravity",
+    "GitHub stars: 9641",
+    "Last pushed: 2026-12-21"
+  ],
+  "id": "candidate-tool-github-zenstory-ai-oh-story",
+  "canonicalKey": "tool:github:zenstory-ai/oh-story",
+  "firstDiscoveredAt": "2026-12-22",
+  "lastSeenAt": "2026-12-22",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-22-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-22"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "oh-story is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+      "Topics: agent-skills, ai-agent, ai-novel-writing, ai-writing, antigravity",
+      "GitHub stars: 9641"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-22",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "oh-story",
+  "publishedAt": "2026-12-22"
+}

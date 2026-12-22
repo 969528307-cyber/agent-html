@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "video-to-markdown",
+  "summary": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
+  "sourceUrl": "https://github.com/clipy-recorder/video-to-markdown",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "cli"
+  ],
+  "githubMetadata": {
+    "owner": "clipy-recorder",
+    "repo": "video-to-markdown",
+    "fullName": "clipy-recorder/video-to-markdown",
+    "stars": 720,
+    "license": "Apache-2.0",
+    "topics": [
+      "ai-agents",
+      "arec",
+      "claude-code",
+      "cli",
+      "clipy",
+      "codex",
+      "cursor",
+      "documentation",
+      "llm",
+      "loom",
+      "markdown",
+      "rag",
+      "speech-to-text",
+      "transcript",
+      "transcription",
+      "video-to-markdown",
+      "video-to-text",
+      "youtube",
+      "youtube-to-markdown",
+      "youtube-transcript"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-06T09:40:42Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-22",
+  "lastChecked": "2026-12-22",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
+    "Topics: ai-agents, arec, claude-code, cli, clipy",
+    "GitHub stars: 720",
+    "Last pushed: 2026-12-06"
+  ],
+  "id": "candidate-tool-github-clipy-recorder-video-to-markdown",
+  "canonicalKey": "tool:github:clipy-recorder/video-to-markdown",
+  "firstDiscoveredAt": "2026-12-22",
+  "lastSeenAt": "2026-12-22",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-22-cli",
+      "module": "cli",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-22"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "video-to-markdown is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to cli.",
+      "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
+      "Topics: ai-agents, arec, claude-code, cli, clipy",
+      "GitHub stars: 720"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-22",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "video-to-markdown",
+  "publishedAt": "2026-12-22"
+}

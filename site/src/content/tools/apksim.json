@@ -1,0 +1,69 @@
+{
+  "id": "apksim",
+  "name": "apksim",
+  "type": "workflow",
+  "status": "published",
+  "summary": "Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.",
+  "description": "Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.",
+  "category": [
+    "mcp"
+  ],
+  "compatibleAgents": [],
+  "officialLinks": [
+    {
+      "label": "Official source",
+      "url": "https://github.com/aglose/apksim",
+      "kind": "source"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/aglose/apksim",
+      "kind": "github"
+    },
+    {
+      "label": "Docs / README",
+      "url": "https://github.com/aglose/apksim#readme",
+      "kind": "docs"
+    },
+    {
+      "label": "Quick start",
+      "url": "https://github.com/aglose/apksim#readme",
+      "kind": "quickstart"
+    },
+    {
+      "label": "Releases",
+      "url": "https://github.com/aglose/apksim/releases",
+      "kind": "releases"
+    }
+  ],
+  "installSummary": "Use the official project links for current install and setup instructions. Generated pages do not mirror commands automatically.",
+  "installSteps": [],
+  "highlights": [
+    "Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.",
+    "Topics: android, android-emulator, android-simulator, android-testing, apk",
+    "GitHub stars: 805",
+    "Last pushed: 2026-12-22"
+  ],
+  "configuration": [],
+  "verificationSteps": [],
+  "securityNotes": [
+    "Generated from source metadata; confirm operational details in the official project before adopting it.",
+    "Review the upstream license, maintenance activity, and issue history before using it in production."
+  ],
+  "maintenanceNotes": [
+    "Source repository last pushed at 2026-12-22T01:39:38Z."
+  ],
+  "requirements": [],
+  "sourceUrl": "https://github.com/aglose/apksim",
+  "repoUrl": "https://github.com/aglose/apksim",
+  "license": "Apache-2.0",
+  "stars": 805,
+  "lastUpdated": "2026-12-22T01:39:38Z",
+  "lastChecked": "2026-12-22",
+  "publishedAt": "2026-12-22",
+  "featured": false,
+  "trendingScore": 0,
+  "relatedLearn": [],
+  "relatedSignals": [],
+  "relatedTools": []
+}

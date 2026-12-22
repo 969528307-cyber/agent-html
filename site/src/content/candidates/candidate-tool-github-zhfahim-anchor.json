@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "anchor",
+  "summary": "Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.",
+  "sourceUrl": "https://github.com/ZhFahim/anchor",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "ZhFahim",
+    "repo": "anchor",
+    "fullName": "ZhFahim/anchor",
+    "stars": 1917,
+    "license": "AGPL-3.0",
+    "topics": [
+      "android",
+      "checklist",
+      "flutter",
+      "google-keep",
+      "google-keep-alternative",
+      "homelab",
+      "ios",
+      "mcp-server",
+      "note-taking",
+      "note-taking-app",
+      "notes",
+      "notes-app",
+      "offline-first",
+      "open-source",
+      "privacy",
+      "pwa",
+      "reminders",
+      "self-hosted",
+      "selfhosted",
+      "sync"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-21T08:09:20Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-22",
+  "lastChecked": "2026-12-22",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.",
+    "Topics: android, checklist, flutter, google-keep, google-keep-alternative",
+    "GitHub stars: 1917",
+    "Last pushed: 2026-12-21"
+  ],
+  "id": "candidate-tool-github-zhfahim-anchor",
+  "canonicalKey": "tool:github:zhfahim/anchor",
+  "firstDiscoveredAt": "2026-12-22",
+  "lastSeenAt": "2026-12-22",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-22-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-22"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "anchor is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.",
+      "Topics: android, checklist, flutter, google-keep, google-keep-alternative",
+      "GitHub stars: 1917"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-22",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "anchor",
+  "publishedAt": "2026-12-22"
+}
