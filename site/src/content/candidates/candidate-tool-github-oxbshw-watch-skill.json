@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "watch-skill",
+  "summary": "Give AI agents eyes, ears, and verifiable results. Watch Skill turns video, audio and screen activity into searchable, timestamped evidence and proves work with deterministic contracts, not model opinion. DeepWatch is the agent workspace built on DeepSeek Harness. Python + npm, MCP, CLI, REST, Web.",
+  "sourceUrl": "https://github.com/oxbshw/watch-skill",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "oxbshw",
+    "repo": "watch-skill",
+    "fullName": "oxbshw/watch-skill",
+    "stars": 702,
+    "license": "MIT",
+    "topics": [
+      "agent-observability",
+      "agent-skills",
+      "agentic-ai",
+      "ai-agents",
+      "audio-understanding",
+      "computer-vision",
+      "deepseek",
+      "deepseek-harness",
+      "deepwatch",
+      "llm",
+      "local-first",
+      "mcp",
+      "multimodal",
+      "ocr",
+      "python",
+      "speech-to-text",
+      "typescript",
+      "verification",
+      "video-analysis",
+      "video-understanding"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-14T19:55:08Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-23",
+  "lastChecked": "2026-12-23",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Give AI agents eyes, ears, and verifiable results. Watch Skill turns video, audio and screen activity into searchable, timestamped evidence and proves work with deterministic contracts, not model opin",
+    "Topics: agent-observability, agent-skills, agentic-ai, ai-agents, audio-understanding",
+    "GitHub stars: 702",
+    "Last pushed: 2026-12-14"
+  ],
+  "id": "candidate-tool-github-oxbshw-watch-skill",
+  "canonicalKey": "tool:github:oxbshw/watch-skill",
+  "firstDiscoveredAt": "2026-12-23",
+  "lastSeenAt": "2026-12-23",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-23-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-23"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "watch-skill is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "Give AI agents eyes, ears, and verifiable results. Watch Skill turns video, audio and screen activity into searchable, timestamped evidence and proves work with deterministic contracts, not model opin",
+      "Topics: agent-observability, agent-skills, agentic-ai, ai-agents, audio-understanding",
+      "GitHub stars: 702"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-23",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "watch-skill",
+  "publishedAt": "2026-12-23"
+}

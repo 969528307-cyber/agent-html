@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "Antigravity",
+  "summary": "Google Antigravity в России: запуск IDE, 2.0 и CLI (agy) БЕЗ VPN на Windows, macOS, Linux и WSL2. Решение ошибок 400 / 403 / 429 и входа в аккаунт. Доступ к Gemini 4 (Neon, Carbon, Hydrogen) и Claude 5.5.",
+  "sourceUrl": "https://github.com/loysger/Antigravity",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "loysger",
+    "repo": "Antigravity",
+    "fullName": "loysger/Antigravity",
+    "stars": 1233,
+    "license": "MIT",
+    "topics": [
+      "agy",
+      "ai-coding-agent",
+      "ai-ide",
+      "antigravity",
+      "antigravity-2",
+      "antigravity-cli",
+      "antigravity-ide",
+      "api-gateway",
+      "claude-5-5",
+      "claude-opus",
+      "claude-sonnet",
+      "code-assistant",
+      "gemini-4",
+      "google-antigravity",
+      "linux",
+      "local-proxy",
+      "macos",
+      "mcp",
+      "windows",
+      "wsl2"
+    ],
+    "defaultBranch": "master",
+    "lastPushedAt": "2026-12-23T10:49:18Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-23",
+  "lastChecked": "2026-12-23",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Google Antigravity в России: запуск IDE, 2.0 и CLI (agy) БЕЗ VPN на Windows, macOS, Linux и WSL2. Решение ошибок 400 / 403 / 429 и входа в аккаунт. Доступ к Gemini 4 (Neon, Carbon, Hydrogen) и Claude ",
+    "Topics: agy, ai-coding-agent, ai-ide, antigravity, antigravity-2",
+    "GitHub stars: 1233",
+    "Last pushed: 2026-12-23"
+  ],
+  "id": "candidate-tool-github-loysger-antigravity",
+  "canonicalKey": "tool:github:loysger/antigravity",
+  "firstDiscoveredAt": "2026-12-23",
+  "lastSeenAt": "2026-12-23",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-23-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-23"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "Antigravity is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Google Antigravity в России: запуск IDE, 2.0 и CLI (agy) БЕЗ VPN на Windows, macOS, Linux и WSL2. Решение ошибок 400 / 403 / 429 и входа в аккаунт. Доступ к Gemini 4 (Neon, Carbon, Hydrogen) и Claude ",
+      "Topics: agy, ai-coding-agent, ai-ide, antigravity, antigravity-2",
+      "GitHub stars: 1233"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-23",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "antigravity",
+  "publishedAt": "2026-12-23"
+}

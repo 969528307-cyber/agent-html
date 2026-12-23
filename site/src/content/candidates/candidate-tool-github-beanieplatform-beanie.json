@@ -1,0 +1,118 @@
+{
+  "type": "tool",
+  "title": "beanie",
+  "summary": "Application-Aware Data Platform on MongoDB: async Pydantic ODM, Admin, MCP, Analytics & Auth",
+  "sourceUrl": "https://github.com/BeaniePlatform/beanie",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "BeaniePlatform",
+    "repo": "beanie",
+    "fullName": "BeaniePlatform/beanie",
+    "stars": 2716,
+    "license": "NOASSERTION",
+    "topics": [
+      "admin-panel",
+      "analytics",
+      "async",
+      "asyncio",
+      "auth",
+      "beanie",
+      "data-platform",
+      "mcp",
+      "mongo",
+      "mongodb",
+      "notebooks",
+      "odm",
+      "orm",
+      "pydantic",
+      "pymongo",
+      "python",
+      "rust",
+      "vector-search"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-23T23:44:26Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-23",
+  "lastChecked": "2026-12-23",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Application-Aware Data Platform on MongoDB: async Pydantic ODM, Admin, MCP, Analytics & Auth",
+    "Topics: admin-panel, analytics, async, asyncio, auth",
+    "GitHub stars: 2716",
+    "Last pushed: 2026-12-23"
+  ],
+  "id": "candidate-tool-github-beanieplatform-beanie",
+  "canonicalKey": "tool:github:beanieplatform/beanie",
+  "firstDiscoveredAt": "2026-12-23",
+  "lastSeenAt": "2026-12-23",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-23-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-23"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "beanie is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Application-Aware Data Platform on MongoDB: async Pydantic ODM, Admin, MCP, Analytics & Auth",
+      "Topics: admin-panel, analytics, async, asyncio, auth",
+      "GitHub stars: 2716"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-23",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "beanie",
+  "publishedAt": "2026-12-23"
+}

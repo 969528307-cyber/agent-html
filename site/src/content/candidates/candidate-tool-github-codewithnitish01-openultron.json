@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "OpenUltron",
+  "summary": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+  "sourceUrl": "https://github.com/codeWithNitish01/OpenUltron",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-app"
+  ],
+  "githubMetadata": {
+    "owner": "codeWithNitish01",
+    "repo": "OpenUltron",
+    "fullName": "codeWithNitish01/OpenUltron",
+    "stars": 3519,
+    "license": "Apache-2.0",
+    "topics": [
+      "ai-agent",
+      "ai-assistant",
+      "android",
+      "computer-use",
+      "jarvis",
+      "llm",
+      "local-first",
+      "nemotron",
+      "ollama",
+      "openjarvis",
+      "openrouter",
+      "privacy",
+      "python",
+      "react",
+      "speech-recognition",
+      "ultron",
+      "voice-assistant",
+      "wake-word",
+      "whisper",
+      "windows"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-23T23:28:33Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-23",
+  "lastChecked": "2026-12-23",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Sta",
+    "Topics: ai-agent, ai-assistant, android, computer-use, jarvis",
+    "GitHub stars: 3519",
+    "Last pushed: 2026-12-23"
+  ],
+  "id": "candidate-tool-github-codewithnitish01-openultron",
+  "canonicalKey": "tool:github:codewithnitish01/openultron",
+  "firstDiscoveredAt": "2026-12-23",
+  "lastSeenAt": "2026-12-23",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-23-agent-app",
+      "module": "agent-app",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-23"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "OpenUltron is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-app.",
+      "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Sta",
+      "Topics: ai-agent, ai-assistant, android, computer-use, jarvis",
+      "GitHub stars: 3519"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-23",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "openultron",
+  "publishedAt": "2026-12-23"
+}

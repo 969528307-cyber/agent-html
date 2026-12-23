@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "second-brain",
+  "summary": "Second Brain is an AI agent framework that acts as an operating system, using a plugin system and microkernel architecture to expand its own capabilities while remaining secure.",
+  "sourceUrl": "https://github.com/henrydaum/second-brain",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-app"
+  ],
+  "githubMetadata": {
+    "owner": "henrydaum",
+    "repo": "second-brain",
+    "fullName": "henrydaum/second-brain",
+    "stars": 704,
+    "license": "MIT",
+    "topics": [
+      "agentic-ai",
+      "agentic-workflow",
+      "agents",
+      "ai",
+      "ai-agent",
+      "ai-agents",
+      "ai-assistants",
+      "automation",
+      "browser-automation",
+      "llm",
+      "llms",
+      "local-first",
+      "mcp",
+      "microkernel",
+      "open-source",
+      "personal-assistant",
+      "plugin-system",
+      "python",
+      "self-hosted",
+      "workflow-automation"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-23T14:53:27Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-23",
+  "lastChecked": "2026-12-23",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Second Brain is an AI agent framework that acts as an operating system, using a plugin system and microkernel architecture to expand its own capabilities while remaining secure.",
+    "Topics: agentic-ai, agentic-workflow, agents, ai, ai-agent",
+    "GitHub stars: 704",
+    "Last pushed: 2026-12-23"
+  ],
+  "id": "candidate-tool-github-henrydaum-second-brain",
+  "canonicalKey": "tool:github:henrydaum/second-brain",
+  "firstDiscoveredAt": "2026-12-23",
+  "lastSeenAt": "2026-12-23",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-23-agent-app",
+      "module": "agent-app",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-23"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "second-brain is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-app.",
+      "Second Brain is an AI agent framework that acts as an operating system, using a plugin system and microkernel architecture to expand its own capabilities while remaining secure.",
+      "Topics: agentic-ai, agentic-workflow, agents, ai, ai-agent",
+      "GitHub stars: 704"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "publishedAs": "second-brain",
+  "publishedAt": "2026-12-23",
+  "reviewedAt": "2026-12-23",
+  "reviewedBy": "local-review"
+}

@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "nomily-app",
+  "summary": "Zero-subscription, on-device & BYOK voice second brain for iOS, Apple Watch, Android & BLE recorders — with optional Docker self-hosting and 52 MCP tools for AI agents.",
+  "sourceUrl": "https://github.com/nomily-ai/nomily-app",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "nomily-ai",
+    "repo": "nomily-app",
+    "fullName": "nomily-ai/nomily-app",
+    "stars": 1024,
+    "license": "NOASSERTION",
+    "topics": [
+      "ai-agent",
+      "ai-voice-recorder",
+      "android",
+      "apple-watch",
+      "asr",
+      "byok",
+      "claude",
+      "diarization",
+      "ios",
+      "local-asr",
+      "mcp",
+      "mcp-server",
+      "ollama",
+      "plaud-alternative",
+      "privacy",
+      "self-hosted",
+      "transcription",
+      "vobot-v05e",
+      "voice-recorder",
+      "whisper"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-23T07:11:40Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-23",
+  "lastChecked": "2026-12-23",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Zero-subscription, on-device & BYOK voice second brain for iOS, Apple Watch, Android & BLE recorders — with optional Docker self-hosting and 52 MCP tools for AI agents.",
+    "Topics: ai-agent, ai-voice-recorder, android, apple-watch, asr",
+    "GitHub stars: 1024",
+    "Last pushed: 2026-12-23"
+  ],
+  "id": "candidate-tool-github-nomily-ai-nomily-app",
+  "canonicalKey": "tool:github:nomily-ai/nomily-app",
+  "firstDiscoveredAt": "2026-12-23",
+  "lastSeenAt": "2026-12-23",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-23-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-23"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "nomily-app is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Zero-subscription, on-device & BYOK voice second brain for iOS, Apple Watch, Android & BLE recorders — with optional Docker self-hosting and 52 MCP tools for AI agents.",
+      "Topics: ai-agent, ai-voice-recorder, android, apple-watch, asr",
+      "GitHub stars: 1024"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-23",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "nomily-app",
+  "publishedAt": "2026-12-23"
+}

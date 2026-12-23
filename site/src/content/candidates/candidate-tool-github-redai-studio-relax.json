@@ -1,0 +1,109 @@
+{
+  "type": "tool",
+  "title": "Relax",
+  "summary": "An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at Scale",
+  "sourceUrl": "https://github.com/redai-studio/Relax",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-framework"
+  ],
+  "githubMetadata": {
+    "owner": "redai-studio",
+    "repo": "Relax",
+    "fullName": "redai-studio/Relax",
+    "stars": 728,
+    "license": "Apache-2.0",
+    "topics": [
+      "agentic-rl",
+      "distributed-training",
+      "grpo",
+      "multi-agent",
+      "multimodal",
+      "post-training",
+      "ray-serve",
+      "reinforcement-learning",
+      "rlhf"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-23T21:07:26Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-23",
+  "lastChecked": "2026-12-23",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at Scale",
+    "Topics: agentic-rl, distributed-training, grpo, multi-agent, multimodal",
+    "GitHub stars: 728",
+    "Last pushed: 2026-12-23"
+  ],
+  "id": "candidate-tool-github-redai-studio-relax",
+  "canonicalKey": "tool:github:redai-studio/relax",
+  "firstDiscoveredAt": "2026-12-23",
+  "lastSeenAt": "2026-12-23",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-23-agent-framework",
+      "module": "agent-framework",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-23"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "Relax is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-framework.",
+      "An Asynchronous Reinforcement Learning Engine for Omni-Modal Post-Training at Scale",
+      "Topics: agentic-rl, distributed-training, grpo, multi-agent, multimodal",
+      "GitHub stars: 728"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-23",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "relax",
+  "publishedAt": "2026-12-23"
+}

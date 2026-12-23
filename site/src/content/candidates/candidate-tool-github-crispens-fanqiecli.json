@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "fanqiecli",
+  "summary": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+  "sourceUrl": "https://github.com/crispens/fanqiecli",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "cli"
+  ],
+  "githubMetadata": {
+    "owner": "crispens",
+    "repo": "fanqiecli",
+    "fullName": "crispens/fanqiecli",
+    "stars": 792,
+    "license": "NOASSERTION",
+    "topics": [
+      "agent-skill",
+      "ai-agent",
+      "chinese-novel",
+      "claude-code",
+      "claude-code-skill",
+      "cli",
+      "codex",
+      "cursor",
+      "downloader",
+      "ebook-downloader",
+      "fanqie",
+      "fanqie-cli",
+      "fanqie-novel",
+      "fanqie-novel-downloader",
+      "fanqienovel",
+      "novel",
+      "novel-downloader",
+      "novel-reader",
+      "tomato-novel",
+      "web-novel"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-21T03:37:32Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-23",
+  "lastChecked": "2026-12-23",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+    "Topics: agent-skill, ai-agent, chinese-novel, claude-code, claude-code-skill",
+    "GitHub stars: 792",
+    "Last pushed: 2026-12-21"
+  ],
+  "id": "candidate-tool-github-crispens-fanqiecli",
+  "canonicalKey": "tool:github:crispens/fanqiecli",
+  "firstDiscoveredAt": "2026-12-23",
+  "lastSeenAt": "2026-12-23",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-23-cli",
+      "module": "cli",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-23"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "fanqiecli is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to cli.",
+      "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+      "Topics: agent-skill, ai-agent, chinese-novel, claude-code, claude-code-skill",
+      "GitHub stars: 792"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-23",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "fanqiecli",
+  "publishedAt": "2026-12-23"
+}
