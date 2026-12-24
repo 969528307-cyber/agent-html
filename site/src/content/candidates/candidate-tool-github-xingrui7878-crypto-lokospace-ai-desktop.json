@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "LokoSpace-AI-Desktop",
+  "summary": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE solutions. 多智能体协作、智能体群聊、AI 插件开发与商业化、企业级 FDE 解决方案。",
+  "sourceUrl": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "xingrui7878-crypto",
+    "repo": "LokoSpace-AI-Desktop",
+    "fullName": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "stars": 735,
+    "license": "MIT",
+    "topics": [
+      "agent-framework",
+      "agent-harness",
+      "agent-orchestration",
+      "agent-skills",
+      "ai-agents",
+      "ai-desktop",
+      "ai-plugins",
+      "claude-code",
+      "codex",
+      "deepseek-harness",
+      "fde",
+      "forward-deployed-engineering",
+      "group-chat",
+      "mcp",
+      "multi-agent",
+      "multi-agent-systems",
+      "orca",
+      "plugin-framework",
+      "plugin-sdk",
+      "workflow-automation"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-24T23:40:44Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-24",
+  "lastChecked": "2026-12-24",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orc",
+    "Topics: agent-framework, agent-harness, agent-orchestration, agent-skills, ai-agents",
+    "GitHub stars: 735",
+    "Last pushed: 2026-12-24"
+  ],
+  "id": "candidate-tool-github-xingrui7878-crypto-lokospace-ai-desktop",
+  "canonicalKey": "tool:github:xingrui7878-crypto/lokospace-ai-desktop",
+  "firstDiscoveredAt": "2026-12-24",
+  "lastSeenAt": "2026-12-24",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-24-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-24"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "LokoSpace-AI-Desktop is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orc",
+      "Topics: agent-framework, agent-harness, agent-orchestration, agent-skills, ai-agents",
+      "GitHub stars: 735"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-24",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "lokospace-ai-desktop",
+  "publishedAt": "2026-12-24"
+}
