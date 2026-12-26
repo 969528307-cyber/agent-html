@@ -1,0 +1,108 @@
+{
+  "type": "tool",
+  "title": "Moltskin-Browser",
+  "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+  "sourceUrl": "https://github.com/yushui2022/Moltskin-Browser",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "yushui2022",
+    "repo": "Moltskin-Browser",
+    "fullName": "yushui2022/Moltskin-Browser",
+    "stars": 817,
+    "license": "MIT",
+    "topics": [
+      "ai-agent",
+      "anti-detect-browser",
+      "browser-automation",
+      "claude-code",
+      "fingerprint-browser",
+      "mcp",
+      "mcp-server",
+      "multi-profile"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-26T13:19:14Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-26",
+  "lastChecked": "2026-12-26",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "Topics: ai-agent, anti-detect-browser, browser-automation, claude-code, fingerprint-browser",
+    "GitHub stars: 817",
+    "Last pushed: 2026-12-26"
+  ],
+  "id": "candidate-tool-github-yushui2022-moltskin-browser",
+  "canonicalKey": "tool:github:yushui2022/moltskin-browser",
+  "firstDiscoveredAt": "2026-12-26",
+  "lastSeenAt": "2026-12-26",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-26-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-26"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "Moltskin-Browser is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "Topics: ai-agent, anti-detect-browser, browser-automation, claude-code, fingerprint-browser",
+      "GitHub stars: 817"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-26",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "moltskin-browser",
+  "publishedAt": "2026-12-26"
+}
