@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "gitranks-ui",
+  "summary": "GitHub rankings, analytics and README badges for developers, repositories and organizations.",
+  "sourceUrl": "https://github.com/gitranks/gitranks-ui",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "gitranks",
+    "repo": "gitranks-ui",
+    "fullName": "gitranks/gitranks-ui",
+    "stars": 710,
+    "license": "MIT",
+    "topics": [
+      "badge",
+      "badges",
+      "byok",
+      "claude-code",
+      "contributions",
+      "github",
+      "github-badges",
+      "github-profile",
+      "github-profile-card",
+      "github-profile-readme",
+      "github-ranking",
+      "github-readme-stats",
+      "github-stats",
+      "mcp-server",
+      "open-source-contribution",
+      "open-source-contributions",
+      "profile-readme",
+      "ranking",
+      "readme-badges",
+      "readme-stats"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-27T19:48:48Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-27",
+  "lastChecked": "2026-12-27",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "GitHub rankings, analytics and README badges for developers, repositories and organizations.",
+    "Topics: badge, badges, byok, claude-code, contributions",
+    "GitHub stars: 710",
+    "Last pushed: 2026-12-27"
+  ],
+  "id": "candidate-tool-github-gitranks-gitranks-ui",
+  "canonicalKey": "tool:github:gitranks/gitranks-ui",
+  "firstDiscoveredAt": "2026-12-27",
+  "lastSeenAt": "2026-12-27",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-27-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-27"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "gitranks-ui is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "GitHub rankings, analytics and README badges for developers, repositories and organizations.",
+      "Topics: badge, badges, byok, claude-code, contributions",
+      "GitHub stars: 710"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-27",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "gitranks-ui",
+  "publishedAt": "2026-12-27"
+}
