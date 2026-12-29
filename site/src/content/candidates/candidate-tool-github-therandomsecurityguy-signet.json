@@ -1,0 +1,110 @@
+{
+  "type": "tool",
+  "title": "signet",
+  "summary": "The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.",
+  "sourceUrl": "https://github.com/therandomsecurityguy/signet",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "therandomsecurityguy",
+    "repo": "signet",
+    "fullName": "therandomsecurityguy/signet",
+    "stars": 1217,
+    "license": "BSD-3-Clause",
+    "topics": [
+      "agent-registry",
+      "ai-agents",
+      "governance",
+      "mcp",
+      "provenance",
+      "signet",
+      "sigstore",
+      "supply-chain-security",
+      "transparency-log",
+      "typescript"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-29T00:06:52Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-29",
+  "lastChecked": "2026-12-29",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.",
+    "Topics: agent-registry, ai-agents, governance, mcp, provenance",
+    "GitHub stars: 1217",
+    "Last pushed: 2026-12-29"
+  ],
+  "id": "candidate-tool-github-therandomsecurityguy-signet",
+  "canonicalKey": "tool:github:therandomsecurityguy/signet",
+  "firstDiscoveredAt": "2026-12-29",
+  "lastSeenAt": "2026-12-29",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-29-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-29"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "signet is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.",
+      "Topics: agent-registry, ai-agents, governance, mcp, provenance",
+      "GitHub stars: 1217"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-29",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "signet",
+  "publishedAt": "2026-12-29"
+}

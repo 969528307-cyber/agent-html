@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "Browser4",
+  "summary": "Browser4 — One Agent. All Browsers. Intelligent Extraction at Scale. Harness, CLI, swarm, coroutine safe, web mining, X-SQL, persistence, and more.",
+  "sourceUrl": "https://github.com/platonai/Browser4",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "platonai",
+    "repo": "Browser4",
+    "fullName": "platonai/Browser4",
+    "stars": 1216,
+    "license": "Apache-2.0",
+    "topics": [
+      "agentic-ai",
+      "agentic-browser",
+      "ai-browser",
+      "browser-agent",
+      "browser-automation",
+      "browser-infra",
+      "browser-use-agent",
+      "chrome-browser",
+      "chrome-devtools-protocol",
+      "chrome-extension",
+      "chrome-headless",
+      "crawler",
+      "deepseek",
+      "deepseek-harness",
+      "dsh",
+      "dsh-plugin",
+      "headless-browser",
+      "mcp",
+      "mcp-server",
+      "web-scraping"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-28T15:28:33Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-29",
+  "lastChecked": "2026-12-29",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Browser4 — One Agent. All Browsers. Intelligent Extraction at Scale. Harness, CLI, swarm, coroutine safe, web mining, X-SQL, persistence, and more.",
+    "Topics: agentic-ai, agentic-browser, ai-browser, browser-agent, browser-automation",
+    "GitHub stars: 1216",
+    "Last pushed: 2026-12-28"
+  ],
+  "id": "candidate-tool-github-platonai-browser4",
+  "canonicalKey": "tool:github:platonai/browser4",
+  "firstDiscoveredAt": "2026-12-29",
+  "lastSeenAt": "2026-12-29",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-29-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-29"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "Browser4 is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "Browser4 — One Agent. All Browsers. Intelligent Extraction at Scale. Harness, CLI, swarm, coroutine safe, web mining, X-SQL, persistence, and more.",
+      "Topics: agentic-ai, agentic-browser, ai-browser, browser-agent, browser-automation",
+      "GitHub stars: 1216"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-29",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "browser4",
+  "publishedAt": "2026-12-29"
+}

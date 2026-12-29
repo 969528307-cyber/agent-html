@@ -1,0 +1,115 @@
+{
+  "type": "tool",
+  "title": "mijia-desktop",
+  "summary": "米家桌面版（Mijia Desktop）是适用于 Windows 10/11 的开源米家客户端。用米家电脑版控制智能家居设备，把常用设备固定为桌面小组件，在米家监控中同屏查看多路摄像头，或通过米家 MCP 接入 AI 助手。An independent Xiaomi Home desktop client for Windows (Mi Home).",
+  "sourceUrl": "https://github.com/ALittlePandaMan/mijia-desktop",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "ALittlePandaMan",
+    "repo": "mijia-desktop",
+    "fullName": "ALittlePandaMan/mijia-desktop",
+    "stars": 709,
+    "license": "MIT",
+    "topics": [
+      "camera-monitoring",
+      "desktop-widgets",
+      "home-automation",
+      "mcp-server",
+      "mi-home",
+      "mijia",
+      "miot",
+      "model-context-protocol",
+      "rust",
+      "smart-home",
+      "tauri",
+      "typescript",
+      "windows",
+      "xiaomi",
+      "xiaomi-home"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-28T06:06:43Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-29",
+  "lastChecked": "2026-12-29",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "米家桌面版（Mijia Desktop）是适用于 Windows 10/11 的开源米家客户端。用米家电脑版控制智能家居设备，把常用设备固定为桌面小组件，在米家监控中同屏查看多路摄像头，或通过米家 MCP 接入 AI 助手。An independent Xiaomi Home desktop client for Windows (Mi Home).",
+    "Topics: camera-monitoring, desktop-widgets, home-automation, mcp-server, mi-home",
+    "GitHub stars: 709",
+    "Last pushed: 2026-12-28"
+  ],
+  "id": "candidate-tool-github-alittlepandaman-mijia-desktop",
+  "canonicalKey": "tool:github:alittlepandaman/mijia-desktop",
+  "firstDiscoveredAt": "2026-12-29",
+  "lastSeenAt": "2026-12-29",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-29-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-29"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "mijia-desktop is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "米家桌面版（Mijia Desktop）是适用于 Windows 10/11 的开源米家客户端。用米家电脑版控制智能家居设备，把常用设备固定为桌面小组件，在米家监控中同屏查看多路摄像头，或通过米家 MCP 接入 AI 助手。An independent Xiaomi Home desktop client for Windows (Mi Home).",
+      "Topics: camera-monitoring, desktop-widgets, home-automation, mcp-server, mi-home",
+      "GitHub stars: 709"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-29",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "mijia-desktop",
+  "publishedAt": "2026-12-29"
+}
