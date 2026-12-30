@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "imcodes",
+  "summary": "Stop chatting with one AI. Command an AI Force. Self-hosted AI Agent IM: Remote Computer Use, cross-machine synced memory, 7-day quota balancing across 18+ SDKs, isolated cross-vendor review, behind-NAT 4K remote desktop & Desktop/Mobile/Watch sync.",
+  "sourceUrl": "https://github.com/im4codes/imcodes",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-framework"
+  ],
+  "githubMetadata": {
+    "owner": "im4codes",
+    "repo": "imcodes",
+    "fullName": "im4codes/imcodes",
+    "stars": 910,
+    "license": "NOASSERTION",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "automation",
+      "claude",
+      "claude-code",
+      "codex",
+      "codex-cli",
+      "coding-agent",
+      "computer-use",
+      "developer-tools",
+      "gemini",
+      "gemini-cli",
+      "instant-messaging",
+      "mcp",
+      "multi-agent",
+      "openai",
+      "openclaw",
+      "remote-desktop",
+      "self-hosted",
+      "workspace"
+    ],
+    "defaultBranch": "master",
+    "lastPushedAt": "2026-12-30T00:54:04Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-30",
+  "lastChecked": "2026-12-30",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Stop chatting with one AI. Command an AI Force. Self-hosted AI Agent IM: Remote Computer Use, cross-machine synced memory, 7-day quota balancing across 18+ SDKs, isolated cross-vendor review, behind-N",
+    "Topics: ai, ai-agents, automation, claude, claude-code",
+    "GitHub stars: 910",
+    "Last pushed: 2026-12-30"
+  ],
+  "id": "candidate-tool-github-im4codes-imcodes",
+  "canonicalKey": "tool:github:im4codes/imcodes",
+  "firstDiscoveredAt": "2026-12-30",
+  "lastSeenAt": "2026-12-30",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-30-agent-framework",
+      "module": "agent-framework",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-30"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "imcodes is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-framework.",
+      "Stop chatting with one AI. Command an AI Force. Self-hosted AI Agent IM: Remote Computer Use, cross-machine synced memory, 7-day quota balancing across 18+ SDKs, isolated cross-vendor review, behind-N",
+      "Topics: ai, ai-agents, automation, claude, claude-code",
+      "GitHub stars: 910"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-30",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "imcodes",
+  "publishedAt": "2026-12-30"
+}

@@ -1,0 +1,112 @@
+{
+  "type": "tool",
+  "title": "AntOmniEvo",
+  "summary": "An auto-evolution framework that optimizes anything — your 7×24 team of algorithm engineers.",
+  "sourceUrl": "https://github.com/inclusionAI/AntOmniEvo",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-framework"
+  ],
+  "githubMetadata": {
+    "owner": "inclusionAI",
+    "repo": "AntOmniEvo",
+    "fullName": "inclusionAI/AntOmniEvo",
+    "stars": 1234,
+    "license": "Apache-2.0",
+    "topics": [
+      "agent",
+      "agent-evolution",
+      "agentic",
+      "auto-optimization",
+      "automation",
+      "evolutionary-algorithms",
+      "framework",
+      "llm-agent",
+      "loop-engineering",
+      "multi-agent",
+      "rsi-ai",
+      "self-improvement"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-29T09:00:59Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-30",
+  "lastChecked": "2026-12-30",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "An auto-evolution framework that optimizes anything — your 7×24 team of algorithm engineers.",
+    "Topics: agent, agent-evolution, agentic, auto-optimization, automation",
+    "GitHub stars: 1234",
+    "Last pushed: 2026-12-29"
+  ],
+  "id": "candidate-tool-github-inclusionai-antomnievo",
+  "canonicalKey": "tool:github:inclusionai/antomnievo",
+  "firstDiscoveredAt": "2026-12-30",
+  "lastSeenAt": "2026-12-30",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-30-agent-framework",
+      "module": "agent-framework",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-30"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "AntOmniEvo is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-framework.",
+      "An auto-evolution framework that optimizes anything — your 7×24 team of algorithm engineers.",
+      "Topics: agent, agent-evolution, agentic, auto-optimization, automation",
+      "GitHub stars: 1234"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "publishedAs": "antomnievo",
+  "publishedAt": "2026-12-30",
+  "reviewedAt": "2026-12-30",
+  "reviewedBy": "local-review"
+}

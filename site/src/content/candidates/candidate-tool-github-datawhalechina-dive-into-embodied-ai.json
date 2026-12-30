@@ -1,0 +1,119 @@
+{
+  "type": "tool",
+  "title": "dive-into-embodied-ai",
+  "summary": "从零到一搭建一台具身智能机器人:深入强化学习、World-Model、VLA 等智能决策方法的工程落地,贯穿仿真环境、控制器、运动规划、感知系统等技能树模块,并在真实项目中跑通\"决策—控制—感知\"完整链路。",
+  "sourceUrl": "https://github.com/datawhalechina/dive-into-embodied-ai",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "datawhalechina",
+    "repo": "dive-into-embodied-ai",
+    "fullName": "datawhalechina/dive-into-embodied-ai",
+    "stars": 1145,
+    "license": "",
+    "topics": [
+      "agentic-robotics",
+      "datawhale",
+      "embodied-ai",
+      "humanoid-robot",
+      "imitation-learning",
+      "isaac-lab",
+      "lerobot",
+      "mcp",
+      "mujoco",
+      "quadruped-robot",
+      "reinforcement-learning",
+      "robot-learning",
+      "robotics",
+      "ros2",
+      "sim2real",
+      "tutorial",
+      "vision-language-action",
+      "vla",
+      "world-models"
+    ],
+    "defaultBranch": "master",
+    "lastPushedAt": "2026-12-30T00:51:20Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-30",
+  "lastChecked": "2026-12-30",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "从零到一搭建一台具身智能机器人:深入强化学习、World-Model、VLA 等智能决策方法的工程落地,贯穿仿真环境、控制器、运动规划、感知系统等技能树模块,并在真实项目中跑通\"决策—控制—感知\"完整链路。",
+    "Topics: agentic-robotics, datawhale, embodied-ai, humanoid-robot, imitation-learning",
+    "GitHub stars: 1145",
+    "Last pushed: 2026-12-30"
+  ],
+  "id": "candidate-tool-github-datawhalechina-dive-into-embodied-ai",
+  "canonicalKey": "tool:github:datawhalechina/dive-into-embodied-ai",
+  "firstDiscoveredAt": "2026-12-30",
+  "lastSeenAt": "2026-12-30",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-30-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-30"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "dive-into-embodied-ai is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "从零到一搭建一台具身智能机器人:深入强化学习、World-Model、VLA 等智能决策方法的工程落地,贯穿仿真环境、控制器、运动规划、感知系统等技能树模块,并在真实项目中跑通\"决策—控制—感知\"完整链路。",
+      "Topics: agentic-robotics, datawhale, embodied-ai, humanoid-robot, imitation-learning",
+      "GitHub stars: 1145"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-30",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "dive-into-embodied-ai",
+  "publishedAt": "2026-12-30"
+}

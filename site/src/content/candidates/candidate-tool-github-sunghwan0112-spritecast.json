@@ -1,0 +1,111 @@
+{
+  "type": "tool",
+  "title": "spritecast",
+  "summary": "Claude Code plugin: game sprites at your game's exact camera angle, drawn in your art style - props, 8-direction walking characters, characters seated on your own chairs (3D-guided)",
+  "sourceUrl": "https://github.com/Sunghwan0112/spritecast",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "skill"
+  ],
+  "githubMetadata": {
+    "owner": "Sunghwan0112",
+    "repo": "spritecast",
+    "fullName": "Sunghwan0112/spritecast",
+    "stars": 705,
+    "license": "MIT",
+    "topics": [
+      "agent-skills",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "game-assets",
+      "gamedev",
+      "isometric",
+      "sprite-generator",
+      "sprite-sheet",
+      "sprites",
+      "walk-cycle"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-20T07:20:15Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-30",
+  "lastChecked": "2026-12-30",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Claude Code plugin: game sprites at your game's exact camera angle, drawn in your art style - props, 8-direction walking characters, characters seated on your own chairs (3D-guided)",
+    "Topics: agent-skills, claude-code, claude-code-plugin, claude-skills, game-assets",
+    "GitHub stars: 705",
+    "Last pushed: 2026-12-20"
+  ],
+  "id": "candidate-tool-github-sunghwan0112-spritecast",
+  "canonicalKey": "tool:github:sunghwan0112/spritecast",
+  "firstDiscoveredAt": "2026-12-30",
+  "lastSeenAt": "2026-12-30",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-30-skill",
+      "module": "skill",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-30"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "spritecast is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to skill.",
+      "Claude Code plugin: game sprites at your game's exact camera angle, drawn in your art style - props, 8-direction walking characters, characters seated on your own chairs (3D-guided)",
+      "Topics: agent-skills, claude-code, claude-code-plugin, claude-skills, game-assets",
+      "GitHub stars: 705"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-30",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "spritecast",
+  "publishedAt": "2026-12-30"
+}

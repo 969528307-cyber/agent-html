@@ -1,0 +1,118 @@
+{
+  "type": "tool",
+  "title": "Open-Higgsfield",
+  "summary": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+  "sourceUrl": "https://github.com/synvia-corp/Open-Higgsfield",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-app"
+  ],
+  "githubMetadata": {
+    "owner": "synvia-corp",
+    "repo": "Open-Higgsfield",
+    "fullName": "synvia-corp/Open-Higgsfield",
+    "stars": 838,
+    "license": "MIT",
+    "topics": [
+      "ai-agent",
+      "ai-video",
+      "fastapi",
+      "flux",
+      "generative-ai",
+      "higgsfield",
+      "higgsfield-alternative",
+      "image-generation",
+      "kling",
+      "mcp",
+      "open-higgsfield",
+      "open-source",
+      "seedance",
+      "self-hosted",
+      "text-to-image",
+      "text-to-video",
+      "video-generation",
+      "wan"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-24T17:56:01Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-30",
+  "lastChecked": "2026-12-30",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on ",
+    "Topics: ai-agent, ai-video, fastapi, flux, generative-ai",
+    "GitHub stars: 838",
+    "Last pushed: 2026-12-24"
+  ],
+  "id": "candidate-tool-github-synvia-corp-open-higgsfield",
+  "canonicalKey": "tool:github:synvia-corp/open-higgsfield",
+  "firstDiscoveredAt": "2026-12-30",
+  "lastSeenAt": "2026-12-30",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-30-agent-app",
+      "module": "agent-app",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-30"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "Open-Higgsfield is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-app.",
+      "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on ",
+      "Topics: ai-agent, ai-video, fastapi, flux, generative-ai",
+      "GitHub stars: 838"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2026-12-30",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "open-higgsfield",
+  "publishedAt": "2026-12-30"
+}

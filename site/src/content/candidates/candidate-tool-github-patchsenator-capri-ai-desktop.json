@@ -1,0 +1,120 @@
+{
+  "type": "tool",
+  "title": "capri-ai-desktop",
+  "summary": "Capri Capri Capri! Capri — Free open-source AI desktop pet, gaming overlay & voice companion for Windows. Visual GUI for Claude Code, Ollama, DeepSeek & MCP. Joins Discord calls, launches Steam games, comments on gameplay & automates screen tasks offline.",
+  "sourceUrl": "https://github.com/PatchSenator/capri-ai-desktop",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "agent-app"
+  ],
+  "githubMetadata": {
+    "owner": "PatchSenator",
+    "repo": "capri-ai-desktop",
+    "fullName": "PatchSenator/capri-ai-desktop",
+    "stars": 954,
+    "license": "NOASSERTION",
+    "topics": [
+      "ai-agent",
+      "ai-companion",
+      "ai-girlfriend",
+      "ai-waifu",
+      "anime",
+      "automation",
+      "claude",
+      "claude-code",
+      "computer-use",
+      "deepseek",
+      "desktop-assistant",
+      "desktop-automation",
+      "desktop-companion",
+      "desktop-pet",
+      "discord",
+      "gui-agent",
+      "local-llm",
+      "ollama",
+      "voice-assistant",
+      "vtuber"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2026-12-24T20:51:34Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2026-12-30",
+  "lastChecked": "2026-12-30",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "Capri Capri Capri! Capri — Free open-source AI desktop pet, gaming overlay & voice companion for Windows. Visual GUI for Claude Code, Ollama, DeepSeek & MCP. Joins Discord calls, launches Steam games,",
+    "Topics: ai-agent, ai-companion, ai-girlfriend, ai-waifu, anime",
+    "GitHub stars: 954",
+    "Last pushed: 2026-12-24"
+  ],
+  "id": "candidate-tool-github-patchsenator-capri-ai-desktop",
+  "canonicalKey": "tool:github:patchsenator/capri-ai-desktop",
+  "firstDiscoveredAt": "2026-12-30",
+  "lastSeenAt": "2026-12-30",
+  "crawlRuns": [
+    {
+      "runId": "2026-12-30-agent-app",
+      "module": "agent-app",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2026-12-30"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "capri-ai-desktop is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to agent-app.",
+      "Capri Capri Capri! Capri — Free open-source AI desktop pet, gaming overlay & voice companion for Windows. Visual GUI for Claude Code, Ollama, DeepSeek & MCP. Joins Discord calls, launches Steam games,",
+      "Topics: ai-agent, ai-companion, ai-girlfriend, ai-waifu, anime",
+      "GitHub stars: 954"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "publishedAs": "capri-ai-desktop",
+  "publishedAt": "2026-12-30",
+  "reviewedAt": "2026-12-30",
+  "reviewedBy": "local-review"
+}
