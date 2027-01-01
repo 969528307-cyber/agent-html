@@ -1,0 +1,108 @@
+{
+  "type": "tool",
+  "title": "bleed",
+  "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+  "sourceUrl": "https://github.com/anomalyco/bleed",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "anomalyco",
+    "repo": "bleed",
+    "fullName": "anomalyco/bleed",
+    "stars": 1014,
+    "license": "MIT",
+    "topics": [
+      "blood",
+      "design-tool",
+      "graphics-editor",
+      "local-first",
+      "mcp",
+      "photo-editor",
+      "webassembly",
+      "webgpu"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2027-01-01T00:45:01Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2027-01-01",
+  "lastChecked": "2027-01-01",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+    "Topics: blood, design-tool, graphics-editor, local-first, mcp",
+    "GitHub stars: 1014",
+    "Last pushed: 2027-01-01"
+  ],
+  "id": "candidate-tool-github-anomalyco-bleed",
+  "canonicalKey": "tool:github:anomalyco/bleed",
+  "firstDiscoveredAt": "2027-01-01",
+  "lastSeenAt": "2027-01-01",
+  "crawlRuns": [
+    {
+      "runId": "2027-01-01-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2027-01-01"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "bleed is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "Topics: blood, design-tool, graphics-editor, local-first, mcp",
+      "GitHub stars: 1014"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2027-01-01",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "bleed",
+  "publishedAt": "2027-01-01"
+}
