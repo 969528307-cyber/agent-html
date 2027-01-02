@@ -1,0 +1,108 @@
+{
+  "type": "tool",
+  "title": "verge",
+  "summary": "A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) inspection. Built with Rust and GPUI.",
+  "sourceUrl": "https://github.com/zzzgydi/verge",
+  "discoveredFrom": "github",
+  "proposedCategory": [
+    "mcp"
+  ],
+  "githubMetadata": {
+    "owner": "zzzgydi",
+    "repo": "verge",
+    "fullName": "zzzgydi/verge",
+    "stars": 1850,
+    "license": "GPL-3.0",
+    "topics": [
+      "clash",
+      "gpui",
+      "http-proxy",
+      "mcp-server",
+      "mihomo",
+      "network-diagnostics",
+      "proxy-client",
+      "rust"
+    ],
+    "defaultBranch": "main",
+    "lastPushedAt": "2027-01-01T17:04:37Z"
+  },
+  "proposedAgents": [],
+  "discoveredAt": "2027-01-02",
+  "lastChecked": "2027-01-02",
+  "sourceRegistry": {
+    "id": "github-tools-topic-search",
+    "name": "GitHub Tools Topic Search",
+    "type": "github_search",
+    "trustLevel": "high",
+    "refreshInterval": "weekly",
+    "url": "https://api.github.com/search/repositories",
+    "acceptRules": [
+      "github_stars_gte_700",
+      "not_fork",
+      "not_archived",
+      "pushed_within_548_days",
+      "must_have_capability_evidence"
+    ],
+    "rejectRules": [
+      "no_github_metadata",
+      "stale_or_unmaintained",
+      "tutorial_only",
+      "boilerplate_only",
+      "template_only",
+      "example_only"
+    ]
+  },
+  "sourceRegistryId": "github-tools-topic-search",
+  "classificationConfidence": "medium",
+  "status": "published",
+  "reviewScore": {
+    "sourceTrust": 4,
+    "usefulness": 3,
+    "agentRelevance": 4,
+    "verifiability": 4,
+    "freshness": 3,
+    "editorialValue": 3,
+    "permission": 3
+  },
+  "reviewNotes": "Auto-discovered by GitHub topic crawler. Awaiting classification and enrichment.",
+  "extractedSignals": [
+    "A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) inspection. Built with Rust and GPUI.",
+    "Topics: clash, gpui, http-proxy, mcp-server, mihomo",
+    "GitHub stars: 1850",
+    "Last pushed: 2027-01-01"
+  ],
+  "id": "candidate-tool-github-zzzgydi-verge",
+  "canonicalKey": "tool:github:zzzgydi/verge",
+  "firstDiscoveredAt": "2027-01-02",
+  "lastSeenAt": "2027-01-02",
+  "crawlRuns": [
+    {
+      "runId": "2027-01-02-mcp",
+      "module": "mcp",
+      "sourceRegistryId": "github-tools-topic-search",
+      "seenAt": "2027-01-02"
+    }
+  ],
+  "enrichmentDecision": "ready_to_publish",
+  "enrichment": {
+    "decision": "ready_to_publish",
+    "confidence": "medium",
+    "publishType": "tool",
+    "primaryType": "workflow",
+    "whatIsIt": "verge is a workflow automation tool for connecting repeatable agent or app actions.",
+    "helpsWith": [
+      "Relevant to mcp.",
+      "A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) inspection. Built with Rust and GPUI.",
+      "Topics: clash, gpui, http-proxy, mcp-server, mihomo",
+      "GitHub stars: 1850"
+    ],
+    "reasons": [
+      "Source, stars, maintenance, capability evidence, and classification are strong enough for a public page."
+    ],
+    "riskNotes": []
+  },
+  "reviewedAt": "2027-01-02",
+  "reviewedBy": "auto-publisher",
+  "publishedAs": "verge",
+  "publishedAt": "2027-01-02"
+}
